@@ -1,0 +1,1001 @@
+city,age_group,gender,purpose,time_slot,transport_mode,distance_km,duration_min,passengers,carbon_g_total,carbon_g_per_person,cost_inr,is_green
+Delhi,18-25,Other,Healthcare,Morning (7-9 AM),Car (Petrol),26.21,78,1,4228.36,4228.36,87,0
+Mumbai,46-60,Male,Healthcare,Evening (5-8 PM),Car (CNG),8.43,22,1,759.51,759.51,39,0
+Mumbai,46-60,Male,Shopping,Evening (5-8 PM),Bike/Scooter,24.74,75,3,1915.96,638.65,82,0
+Hyderabad,36-45,Other,Leisure,Evening (5-8 PM),Car (Petrol),25.81,152,1,4419.49,4419.49,179,0
+Chennai,18-25,Female,Shopping,Night (8-11 PM),Shared Cab,3.36,17,1,346.84,346.84,44,0
+Pune,26-35,Other,College,Afternoon (12-2 PM),Bike/Scooter,13.59,47,1,1024.04,1024.04,135,0
+Ahmedabad,18-25,Male,Work,Evening (5-8 PM),Metro,10.18,50,2,276.15,138.07,111,1
+Kolkata,46-60,Female,Healthcare,Afternoon (12-2 PM),E-Auto,3.25,15,3,105.56,35.19,15,1
+Hyderabad,46-60,Female,College,Afternoon (12-2 PM),Bike/Scooter,9.39,32,4,760.42,190.1,128,0
+Ahmedabad,46-60,Other,Work,Night (8-11 PM),Car (CNG),26.7,81,1,2576.55,2576.55,109,0
+Kolkata,18-25,Other,Leisure,Evening (5-8 PM),Walking,34.87,206,1,0.0,0.0,378,1
+Pune,36-45,Other,College,Morning (7-9 AM),Car (CNG),10.98,28,1,920.64,920.64,125,0
+Hyderabad,18-25,Other,Shopping,Night (8-11 PM),Electric Car,18.26,70,1,686.42,686.42,75,1
+Mumbai,18-25,Male,Leisure,Morning (7-9 AM),Car (CNG),32.59,176,1,3155.27,3155.27,195,0
+Delhi,46-60,Other,College,Evening (5-8 PM),Shared Cab,17.52,90,2,1601.05,800.52,64,0
+Kolkata,36-45,Female,Leisure,Night (8-11 PM),Auto Rickshaw,32.58,160,3,3081.9,1027.3,234,0
+Delhi,18-25,Male,Work,Afternoon (12-2 PM),Auto Rickshaw,8.64,39,2,752.42,376.21,83,0
+Delhi,26-35,Other,College,Night (8-11 PM),Car (Petrol),30.23,101,1,4698.02,4698.02,323,0
+Chennai,46-60,Female,Work,Morning (7-9 AM),E-Bike,28.45,81,4,533.77,133.44,188,1
+Mumbai,46-60,Male,Healthcare,Afternoon (12-2 PM),Metro,25.76,74,2,682.72,341.36,115,1
+Hyderabad,18-25,Male,College,Afternoon (12-2 PM),E-Bike,9.49,38,1,205.87,205.87,25,1
+Kolkata,46-60,Female,Healthcare,Evening (5-8 PM),E-Bike,17.37,98,2,372.74,186.37,120,1
+Kolkata,36-45,Male,Work,Morning (7-9 AM),Shared Cab,33.55,149,4,3687.43,921.86,135,0
+Pune,18-25,Other,Work,Afternoon (12-2 PM),Car (Petrol),2.7,15,1,456.87,456.87,24,0
+Delhi,18-25,Other,Work,Night (8-11 PM),Walking,3.31,13,2,0.0,0.0,32,1
+Pune,36-45,Female,Shopping,Morning (7-9 AM),E-Auto,7.94,26,4,248.5,62.12,29,1
+Mumbai,26-35,Female,Work,Afternoon (12-2 PM),E-Bike,22.12,63,2,447.97,223.99,190,1
+Pune,36-45,Other,Work,Afternoon (12-2 PM),E-Auto,6.36,32,1,203.54,203.54,68,1
+Hyderabad,26-35,Other,Shopping,Afternoon (12-2 PM),Car (CNG),31.25,95,1,2948.86,2948.86,177,0
+Hyderabad,36-45,Male,Work,Evening (5-8 PM),Cycling,17.61,96,1,0.0,0.0,180,1
+Bangalore,18-25,Male,Work,Afternoon (12-2 PM),Electric Car,34.31,139,1,1279.51,1279.51,383,1
+Mumbai,18-25,Female,College,Afternoon (12-2 PM),Bus,20.81,61,3,967.27,322.42,140,1
+Delhi,26-35,Male,College,Night (8-11 PM),Bus,27.52,108,2,1481.71,740.86,386,1
+Mumbai,18-25,Female,Work,Night (8-11 PM),Bike/Scooter,26.04,150,2,2013.28,1006.64,142,0
+Chennai,26-35,Female,Shopping,Evening (5-8 PM),Auto Rickshaw,28.76,103,2,2567.85,1283.92,141,0
+Delhi,18-25,Female,College,Evening (5-8 PM),E-Auto,12.94,63,3,388.93,129.64,184,1
+Mumbai,18-25,Female,Leisure,Afternoon (12-2 PM),Car (CNG),21.28,112,1,1856.09,1856.09,163,0
+Hyderabad,26-35,Female,Healthcare,Morning (7-9 AM),Car (Petrol),25.1,144,1,3841.74,3841.74,226,0
+Pune,46-60,Female,Healthcare,Evening (5-8 PM),Walking,11.67,59,3,0.0,0.0,100,1
+Bangalore,36-45,Female,Leisure,Morning (7-9 AM),Auto Rickshaw,15.3,75,2,1498.28,749.14,153,0
+Hyderabad,46-60,Other,College,Night (8-11 PM),E-Auto,8.15,38,3,258.47,86.16,66,1
+Bangalore,26-35,Other,Shopping,Afternoon (12-2 PM),Electric Car,3.88,18,1,155.68,155.68,25,1
+Chennai,26-35,Other,Healthcare,Night (8-11 PM),Bike/Scooter,1.83,8,1,138.93,138.93,14,0
+Kolkata,26-35,Male,Leisure,Night (8-11 PM),Auto Rickshaw,6.02,34,1,562.13,562.13,73,0
+Mumbai,36-45,Female,Leisure,Night (8-11 PM),Cycling,9.47,39,4,0.0,0.0,101,1
+Ahmedabad,36-45,Other,Healthcare,Afternoon (12-2 PM),Bike/Scooter,26.28,90,2,2091.75,1045.88,339,0
+Hyderabad,18-25,Male,College,Afternoon (12-2 PM),E-Bike,3.63,13,3,69.49,23.16,49,1
+Kolkata,46-60,Male,College,Night (8-11 PM),Shared Cab,6.2,25,3,584.53,194.84,56,0
+Kolkata,36-45,Female,Healthcare,Night (8-11 PM),Walking,33.17,185,4,0.0,0.0,272,1
+Chennai,46-60,Other,College,Night (8-11 PM),E-Bike,8.46,22,3,167.03,55.68,90,1
+Bangalore,46-60,Male,Healthcare,Afternoon (12-2 PM),Walking,19.16,88,1,0.0,0.0,59,1
+Mumbai,46-60,Female,Work,Night (8-11 PM),E-Auto,13.89,51,4,392.67,98.17,78,1
+Mumbai,18-25,Male,College,Afternoon (12-2 PM),Shared Cab,19.34,72,1,2127.36,2127.36,235,0
+Mumbai,36-45,Female,College,Morning (7-9 AM),Walking,6.18,30,2,0.0,0.0,50,1
+Bangalore,26-35,Male,Leisure,Afternoon (12-2 PM),E-Auto,4.68,17,4,127.08,31.77,33,1
+Delhi,18-25,Female,Leisure,Night (8-11 PM),Shared Cab,27.26,125,1,2916.98,2916.98,337,0
+Pune,18-25,Female,Shopping,Night (8-11 PM),Car (CNG),18.2,100,1,1585.99,1585.99,231,0
+Bangalore,36-45,Female,College,Morning (7-9 AM),Metro,6.99,33,4,175.51,43.88,56,1
+Hyderabad,46-60,Female,College,Night (8-11 PM),E-Bike,9.29,43,4,184.49,46.12,59,1
+Chennai,26-35,Male,College,Night (8-11 PM),Bus,28.13,157,3,1361.59,453.86,260,1
+Ahmedabad,18-25,Male,Shopping,Afternoon (12-2 PM),Cycling,26.78,127,4,0.0,0.0,210,1
+Kolkata,36-45,Female,Healthcare,Evening (5-8 PM),Shared Cab,9.27,35,3,957.4,319.13,70,0
+Hyderabad,46-60,Female,Leisure,Evening (5-8 PM),E-Auto,8.84,32,2,276.94,138.47,40,1
+Delhi,18-25,Other,Shopping,Afternoon (12-2 PM),Auto Rickshaw,11.07,39,2,968.58,484.29,62,0
+Ahmedabad,26-35,Male,Shopping,Night (8-11 PM),Car (CNG),30.67,127,1,2801.19,2801.19,237,0
+Delhi,26-35,Other,Shopping,Morning (7-9 AM),Car (CNG),14.62,69,1,1203.72,1203.72,39,0
+Chennai,46-60,Female,Healthcare,Evening (5-8 PM),Car (CNG),19.97,92,1,1767.17,1767.17,200,0
+Kolkata,26-35,Other,College,Evening (5-8 PM),E-Auto,20.33,119,1,556.26,556.26,291,1
+Delhi,46-60,Female,Work,Afternoon (12-2 PM),Bike/Scooter,9.16,28,4,740.42,185.1,72,0
+Hyderabad,26-35,Female,Work,Afternoon (12-2 PM),Shared Cab,10.61,29,2,1137.31,568.65,149,0
+Bangalore,36-45,Female,Work,Night (8-11 PM),E-Auto,29.11,90,3,798.44,266.15,283,1
+Hyderabad,18-25,Female,Shopping,Evening (5-8 PM),Shared Cab,14.69,64,4,1402.09,350.52,45,0
+Mumbai,18-25,Other,Shopping,Morning (7-9 AM),Car (CNG),8.78,48,1,817.75,817.75,85,0
+Bangalore,46-60,Male,Healthcare,Evening (5-8 PM),E-Bike,18.64,65,4,368.49,92.12,191,1
+Kolkata,36-45,Other,Healthcare,Morning (7-9 AM),Bus,11.92,37,4,548.87,137.22,131,1
+Ahmedabad,18-25,Other,Leisure,Night (8-11 PM),Car (CNG),11.69,69,1,1014.91,1014.91,85,0
+Kolkata,18-25,Male,Shopping,Afternoon (12-2 PM),Car (Petrol),7.38,38,1,1219.92,1219.92,75,0
+Hyderabad,36-45,Other,Work,Night (8-11 PM),E-Bike,30.95,81,2,617.11,308.56,347,1
+Delhi,26-35,Female,Shopping,Evening (5-8 PM),Auto Rickshaw,34.74,143,1,3384.81,3384.81,362,0
+Kolkata,26-35,Male,Shopping,Night (8-11 PM),E-Bike,34.33,152,4,651.41,162.85,154,1
+Pune,46-60,Other,Healthcare,Evening (5-8 PM),Cycling,10.08,51,4,0.0,0.0,134,1
+Pune,26-35,Other,Healthcare,Afternoon (12-2 PM),Cycling,26.94,155,2,0.0,0.0,397,1
+Kolkata,26-35,Female,Work,Afternoon (12-2 PM),Car (Petrol),11.82,67,1,1998.54,1998.54,82,0
+Pune,26-35,Female,College,Morning (7-9 AM),Car (CNG),30.72,133,1,2731.79,2731.79,244,0
+Ahmedabad,46-60,Female,Healthcare,Morning (7-9 AM),E-Auto,12.51,60,3,389.76,129.92,164,1
+Delhi,18-25,Other,Work,Night (8-11 PM),Auto Rickshaw,22.46,135,1,2191.57,2191.57,172,0
+Bangalore,36-45,Female,College,Afternoon (12-2 PM),Shared Cab,11.18,41,1,1012.67,1012.67,65,0
+Kolkata,26-35,Female,Leisure,Afternoon (12-2 PM),Walking,24.18,75,4,0.0,0.0,243,1
+Chennai,26-35,Male,Healthcare,Evening (5-8 PM),E-Bike,22.69,110,4,450.13,112.53,311,1
+Hyderabad,46-60,Female,Work,Afternoon (12-2 PM),Electric Car,33.71,138,1,1399.72,1399.72,200,1
+Kolkata,46-60,Female,Work,Morning (7-9 AM),Walking,13.2,65,1,0.0,0.0,194,1
+Ahmedabad,36-45,Other,College,Morning (7-9 AM),E-Auto,27.38,145,2,777.06,388.53,281,1
+Mumbai,36-45,Female,Healthcare,Afternoon (12-2 PM),E-Auto,27.81,105,2,756.44,378.22,88,1
+Chennai,36-45,Female,Shopping,Evening (5-8 PM),Bike/Scooter,27.74,105,3,2386.29,795.43,355,0
+Delhi,36-45,Male,Healthcare,Morning (7-9 AM),E-Bike,33.74,198,4,626.32,156.58,492,1
+Hyderabad,36-45,Male,College,Night (8-11 PM),Cycling,5.2,27,3,0.0,0.0,50,1
+Mumbai,46-60,Other,Shopping,Night (8-11 PM),Walking,31.06,177,2,0.0,0.0,324,1
+Delhi,26-35,Female,Healthcare,Evening (5-8 PM),Bike/Scooter,2.54,15,1,184.39,184.39,8,0
+Kolkata,46-60,Female,Work,Evening (5-8 PM),Walking,26.24,104,1,0.0,0.0,337,1
+Chennai,36-45,Male,Healthcare,Evening (5-8 PM),E-Bike,16.12,61,3,305.38,101.79,146,1
+Chennai,18-25,Male,Shopping,Afternoon (12-2 PM),Car (CNG),33.27,94,1,3188.45,3188.45,158,0
+Bangalore,26-35,Female,College,Morning (7-9 AM),Walking,7.98,35,2,0.0,0.0,100,1
+Hyderabad,18-25,Male,Work,Evening (5-8 PM),Bike/Scooter,34.58,183,1,2788.65,2788.65,366,0
+Chennai,18-25,Female,Healthcare,Evening (5-8 PM),Walking,12.01,32,4,0.0,0.0,106,1
+Delhi,18-25,Male,Healthcare,Night (8-11 PM),E-Bike,18.13,48,3,394.9,131.63,144,1
+Kolkata,36-45,Other,College,Morning (7-9 AM),Electric Car,4.67,19,1,194.74,194.74,64,1
+Bangalore,36-45,Female,Leisure,Night (8-11 PM),E-Auto,22.23,111,4,678.29,169.57,332,1
+Delhi,26-35,Female,Shopping,Night (8-11 PM),Shared Cab,4.89,27,2,504.13,252.06,37,0
+Kolkata,26-35,Other,Healthcare,Morning (7-9 AM),Metro,25.81,93,3,621.06,207.02,177,1
+Delhi,18-25,Other,Leisure,Evening (5-8 PM),Car (CNG),4.17,21,1,345.02,345.02,52,0
+Delhi,36-45,Female,Work,Afternoon (12-2 PM),Metro,13.02,67,1,336.26,336.26,190,1
+Bangalore,18-25,Female,Leisure,Afternoon (12-2 PM),Electric Car,17.39,65,1,743.91,743.91,161,1
+Kolkata,36-45,Male,College,Evening (5-8 PM),Cycling,34.13,159,1,0.0,0.0,338,1
+Hyderabad,18-25,Male,Leisure,Afternoon (12-2 PM),Bus,12.93,39,4,605.31,151.33,38,1
+Kolkata,18-25,Male,College,Afternoon (12-2 PM),Metro,16.42,59,3,382.37,127.46,199,1
+Mumbai,46-60,Female,College,Morning (7-9 AM),Electric Car,3.77,15,1,149.08,149.08,37,1
+Pune,46-60,Other,Work,Morning (7-9 AM),Metro,4.77,22,3,123.5,41.17,12,1
+Chennai,18-25,Female,Healthcare,Afternoon (12-2 PM),E-Auto,33.14,171,3,1047.36,349.12,208,1
+Bangalore,18-25,Female,Work,Night (8-11 PM),Metro,19.11,85,3,451.96,150.65,56,1
+Delhi,46-60,Male,Shopping,Afternoon (12-2 PM),Bus,20.58,103,4,1044.11,261.03,119,1
+Ahmedabad,46-60,Other,Work,Night (8-11 PM),Shared Cab,32.27,176,2,2961.18,1480.59,247,0
+Hyderabad,26-35,Female,Shopping,Afternoon (12-2 PM),Shared Cab,12.54,39,1,1212.13,1212.13,112,0
+Chennai,18-25,Male,Healthcare,Night (8-11 PM),Car (CNG),5.98,28,1,505.61,505.61,71,0
+Ahmedabad,36-45,Male,Healthcare,Morning (7-9 AM),Electric Car,32.42,153,1,1313.53,1313.53,328,1
+Ahmedabad,36-45,Female,Healthcare,Morning (7-9 AM),E-Bike,22.47,103,3,476.03,158.68,193,1
+Mumbai,46-60,Female,Leisure,Morning (7-9 AM),Bus,29.28,162,1,1340.07,1340.07,293,1
+Ahmedabad,46-60,Male,Shopping,Morning (7-9 AM),Walking,23.16,96,2,0.0,0.0,335,1
+Bangalore,26-35,Female,Shopping,Evening (5-8 PM),Car (Petrol),9.42,38,1,1581.47,1581.47,83,0
+Kolkata,18-25,Other,Healthcare,Evening (5-8 PM),Metro,27.33,73,3,707.7,235.9,78,1
+Hyderabad,26-35,Female,Shopping,Night (8-11 PM),Shared Cab,29.95,138,2,3273.18,1636.59,190,0
+Bangalore,18-25,Other,Healthcare,Evening (5-8 PM),Walking,25.1,112,3,0.0,0.0,316,1
+Mumbai,26-35,Male,Work,Evening (5-8 PM),Bus,11.5,43,4,626.88,156.72,52,1
+Delhi,26-35,Other,Healthcare,Afternoon (12-2 PM),Cycling,27.21,152,1,0.0,0.0,289,1
+Bangalore,18-25,Female,Shopping,Afternoon (12-2 PM),Bike/Scooter,29.27,156,2,2468.56,1234.28,333,0
+Ahmedabad,46-60,Male,Shopping,Night (8-11 PM),Walking,10.69,44,2,0.0,0.0,64,1
+Ahmedabad,26-35,Female,Work,Night (8-11 PM),E-Auto,27.46,109,2,824.28,412.14,347,1
+Pune,26-35,Female,Healthcare,Afternoon (12-2 PM),Cycling,32.77,141,1,0.0,0.0,187,1
+Kolkata,18-25,Female,Work,Night (8-11 PM),Car (CNG),33.18,135,1,2820.19,2820.19,217,0
+Pune,36-45,Male,College,Morning (7-9 AM),Auto Rickshaw,14.13,46,3,1165.29,388.43,199,0
+Hyderabad,18-25,Male,Shopping,Afternoon (12-2 PM),E-Bike,24.67,123,4,457.76,114.44,247,1
+Bangalore,18-25,Male,College,Night (8-11 PM),Cycling,32.97,131,3,0.0,0.0,168,1
+Ahmedabad,26-35,Other,College,Evening (5-8 PM),Car (CNG),4.77,22,1,464.09,464.09,11,0
+Kolkata,18-25,Other,Shopping,Morning (7-9 AM),Car (Petrol),21.9,87,1,3529.82,3529.82,233,0
+Mumbai,18-25,Female,Work,Evening (5-8 PM),Metro,30.69,118,3,697.21,232.4,163,1
+Chennai,36-45,Other,Shopping,Afternoon (12-2 PM),Shared Cab,23.34,106,3,2148.99,716.33,87,0
+Ahmedabad,26-35,Male,College,Morning (7-9 AM),Shared Cab,17.27,51,4,1617.26,404.31,43,0
+Pune,26-35,Female,Shopping,Morning (7-9 AM),E-Auto,18.52,81,3,609.95,203.32,46,1
+Pune,46-60,Female,College,Night (8-11 PM),E-Auto,5.23,29,4,152.76,38.19,71,1
+Ahmedabad,26-35,Other,Shopping,Evening (5-8 PM),Bus,32.43,172,4,1627.75,406.94,98,1
+Delhi,26-35,Other,Healthcare,Evening (5-8 PM),Car (CNG),12.15,49,1,1048.81,1048.81,138,0
+Ahmedabad,18-25,Male,Healthcare,Evening (5-8 PM),Car (Petrol),25.71,120,1,4730.5,4730.5,197,0
+Bangalore,18-25,Male,Shopping,Evening (5-8 PM),Car (Petrol),5.85,31,1,1015.9,1015.9,14,0
+Kolkata,18-25,Other,College,Evening (5-8 PM),Walking,2.1,9,3,0.0,0.0,14,1
+Kolkata,46-60,Other,Work,Evening (5-8 PM),Bus,23.09,67,2,1096.69,548.35,196,1
+Hyderabad,26-35,Male,Healthcare,Afternoon (12-2 PM),Shared Cab,16.17,57,4,1777.52,444.38,74,0
+Ahmedabad,18-25,Other,Leisure,Evening (5-8 PM),Car (CNG),28.56,170,1,2810.76,2810.76,305,0
+Hyderabad,18-25,Male,College,Afternoon (12-2 PM),Bike/Scooter,25.2,119,3,2188.3,729.43,217,0
+Ahmedabad,26-35,Other,Work,Morning (7-9 AM),Car (Petrol),13.27,55,1,2288.51,2288.51,196,0
+Hyderabad,18-25,Male,Shopping,Morning (7-9 AM),Metro,34.99,152,4,913.04,228.26,444,1
+Ahmedabad,26-35,Female,Leisure,Morning (7-9 AM),E-Bike,24.12,134,2,467.4,233.7,289,1
+Delhi,36-45,Male,Shopping,Afternoon (12-2 PM),Cycling,6.2,23,2,0.0,0.0,40,1
+Hyderabad,26-35,Male,Leisure,Evening (5-8 PM),Bike/Scooter,22.25,63,2,1820.74,910.37,216,0
+Mumbai,26-35,Other,Healthcare,Morning (7-9 AM),Car (Petrol),3.76,20,1,696.54,696.54,20,0
+Ahmedabad,46-60,Female,Healthcare,Morning (7-9 AM),Electric Car,19.55,70,1,804.19,804.19,101,1
+Mumbai,36-45,Other,Shopping,Night (8-11 PM),Bike/Scooter,15.95,51,2,1271.98,635.99,97,0
+Bangalore,26-35,Male,Work,Morning (7-9 AM),Bus,18.51,62,1,852.6,852.6,101,1
+Hyderabad,36-45,Male,College,Night (8-11 PM),Metro,30.38,178,2,747.06,373.53,382,1
+Ahmedabad,26-35,Male,Leisure,Evening (5-8 PM),E-Bike,30.89,87,4,617.48,154.37,265,1
+Mumbai,36-45,Other,Work,Morning (7-9 AM),Car (Petrol),10.57,58,1,1831.95,1831.95,114,0
+Kolkata,18-25,Other,Leisure,Afternoon (12-2 PM),Bike/Scooter,31.0,160,3,2592.84,864.28,80,0
+Pune,18-25,Male,Work,Night (8-11 PM),Cycling,10.81,44,3,0.0,0.0,138,1
+Pune,18-25,Male,College,Evening (5-8 PM),Bus,19.97,60,4,971.66,242.91,170,1
+Ahmedabad,36-45,Male,Healthcare,Evening (5-8 PM),Cycling,16.54,71,3,0.0,0.0,233,1
+Pune,18-25,Female,Shopping,Morning (7-9 AM),Cycling,29.16,145,3,0.0,0.0,238,1
+Kolkata,36-45,Other,Leisure,Afternoon (12-2 PM),Walking,11.46,64,1,0.0,0.0,112,1
+Mumbai,26-35,Male,Leisure,Morning (7-9 AM),Walking,17.34,87,4,0.0,0.0,68,1
+Chennai,46-60,Other,Work,Afternoon (12-2 PM),Car (Petrol),16.0,63,1,2675.82,2675.82,74,0
+Chennai,46-60,Other,Shopping,Evening (5-8 PM),Cycling,12.05,52,3,0.0,0.0,174,1
+Hyderabad,36-45,Female,College,Night (8-11 PM),Walking,17.46,61,3,0.0,0.0,86,1
+Pune,46-60,Female,Shopping,Afternoon (12-2 PM),E-Bike,12.86,68,3,279.51,93.17,74,1
+Hyderabad,36-45,Other,Healthcare,Afternoon (12-2 PM),Car (Petrol),10.78,40,1,1911.09,1911.09,84,0
+Chennai,26-35,Male,Work,Afternoon (12-2 PM),Cycling,10.22,35,1,0.0,0.0,102,1
+Chennai,26-35,Male,Leisure,Afternoon (12-2 PM),Car (Petrol),4.41,18,1,724.25,724.25,48,0
+Kolkata,36-45,Female,Shopping,Morning (7-9 AM),Electric Car,32.79,137,1,1410.86,1410.86,151,1
+Delhi,26-35,Female,College,Morning (7-9 AM),Electric Car,20.52,103,1,826.57,826.57,291,1
+Kolkata,18-25,Female,Leisure,Morning (7-9 AM),E-Bike,7.33,41,3,153.9,51.3,98,1
+Pune,46-60,Female,College,Morning (7-9 AM),E-Auto,16.45,71,2,507.45,253.72,215,1
+Pune,36-45,Other,College,Afternoon (12-2 PM),Bike/Scooter,25.86,130,1,2130.15,2130.15,299,0
+Kolkata,46-60,Female,College,Morning (7-9 AM),Metro,18.52,90,2,424.73,212.37,273,1
+Hyderabad,18-25,Female,Shopping,Afternoon (12-2 PM),Metro,9.01,53,3,236.68,78.89,86,1
+Mumbai,36-45,Other,Work,Evening (5-8 PM),Electric Car,5.02,20,1,193.04,193.04,43,1
+Pune,36-45,Female,Leisure,Night (8-11 PM),Walking,8.51,36,4,0.0,0.0,100,1
+Chennai,36-45,Male,Leisure,Morning (7-9 AM),Auto Rickshaw,24.13,127,4,2213.32,553.33,214,0
+Mumbai,46-60,Male,College,Night (8-11 PM),Cycling,31.7,139,2,0.0,0.0,199,1
+Delhi,18-25,Other,Healthcare,Evening (5-8 PM),Cycling,16.15,48,4,0.0,0.0,128,1
+Mumbai,36-45,Other,Work,Morning (7-9 AM),Metro,9.65,31,1,217.27,217.27,25,1
+Delhi,46-60,Female,Healthcare,Night (8-11 PM),E-Bike,2.08,11,4,40.84,10.21,14,1
+Delhi,18-25,Male,Leisure,Night (8-11 PM),Electric Car,33.78,100,1,1452.42,1452.42,445,1
+Bangalore,46-60,Other,Healthcare,Afternoon (12-2 PM),Shared Cab,34.28,176,3,3657.55,1219.18,275,0
+Chennai,46-60,Other,Work,Afternoon (12-2 PM),E-Bike,12.77,74,1,243.94,243.94,31,1
+Chennai,18-25,Male,Work,Night (8-11 PM),Car (CNG),4.43,20,1,361.51,361.51,49,0
+Ahmedabad,36-45,Male,Leisure,Evening (5-8 PM),Auto Rickshaw,19.35,101,2,1830.1,915.05,165,0
+Pune,36-45,Male,Leisure,Afternoon (12-2 PM),Auto Rickshaw,11.26,54,2,941.1,470.55,83,0
+Kolkata,36-45,Other,Healthcare,Night (8-11 PM),Cycling,17.85,103,4,0.0,0.0,218,1
+Bangalore,26-35,Female,Work,Night (8-11 PM),E-Auto,13.8,57,2,435.07,217.53,82,1
+Kolkata,46-60,Female,Work,Afternoon (12-2 PM),Cycling,19.02,65,3,0.0,0.0,198,1
+Mumbai,26-35,Female,College,Evening (5-8 PM),E-Auto,13.82,36,1,423.3,423.3,61,1
+Hyderabad,46-60,Male,Leisure,Afternoon (12-2 PM),Car (Petrol),8.2,42,1,1307.58,1307.58,96,0
+Kolkata,36-45,Other,Healthcare,Night (8-11 PM),Auto Rickshaw,19.77,76,3,1877.34,625.78,119,0
+Delhi,18-25,Other,College,Afternoon (12-2 PM),Shared Cab,16.96,97,3,1811.24,603.75,103,0
+Mumbai,36-45,Male,Healthcare,Afternoon (12-2 PM),E-Auto,19.81,99,3,604.29,201.43,79,1
+Ahmedabad,46-60,Female,College,Evening (5-8 PM),Cycling,23.26,79,4,0.0,0.0,339,1
+Bangalore,18-25,Other,Work,Morning (7-9 AM),Bike/Scooter,25.49,146,1,2034.43,2034.43,225,0
+Kolkata,46-60,Female,Work,Night (8-11 PM),Bike/Scooter,29.65,148,1,2244.59,2244.59,144,0
+Ahmedabad,36-45,Other,Shopping,Morning (7-9 AM),Car (Petrol),1.22,3,1,209.54,209.54,11,0
+Kolkata,36-45,Female,Shopping,Night (8-11 PM),Bike/Scooter,4.64,14,2,341.23,170.62,47,0
+Delhi,18-25,Other,Work,Morning (7-9 AM),Bus,33.62,113,2,1667.22,833.61,198,1
+Kolkata,46-60,Other,Shopping,Morning (7-9 AM),Metro,13.82,65,2,343.84,171.92,42,1
+Mumbai,18-25,Other,Shopping,Morning (7-9 AM),Auto Rickshaw,8.19,46,4,791.37,197.84,45,0
+Bangalore,36-45,Male,Leisure,Afternoon (12-2 PM),Bus,1.53,5,4,72.02,18.0,22,1
+Kolkata,18-25,Other,Shopping,Morning (7-9 AM),Electric Car,31.48,162,1,1216.82,1216.82,120,1
+Delhi,36-45,Male,Shopping,Night (8-11 PM),Metro,8.89,41,4,203.4,50.85,130,1
+Ahmedabad,36-45,Male,Work,Morning (7-9 AM),Auto Rickshaw,13.1,53,4,1283.02,320.75,41,0
+Hyderabad,18-25,Male,Work,Evening (5-8 PM),Bike/Scooter,13.92,42,4,1176.83,294.21,85,0
+Ahmedabad,46-60,Male,Work,Morning (7-9 AM),Bus,26.89,75,4,1237.54,309.38,211,1
+Pune,46-60,Female,Work,Afternoon (12-2 PM),Cycling,4.16,15,4,0.0,0.0,9,1
+Bangalore,18-25,Male,Healthcare,Evening (5-8 PM),Electric Car,13.94,50,1,517.32,517.32,117,1
+Kolkata,46-60,Other,Leisure,Afternoon (12-2 PM),E-Auto,17.46,59,2,479.48,239.74,199,1
+Ahmedabad,46-60,Female,Healthcare,Evening (5-8 PM),Car (CNG),5.61,22,1,455.09,455.09,73,0
+Kolkata,26-35,Female,Shopping,Afternoon (12-2 PM),Electric Car,34.12,124,1,1265.48,1265.48,488,1
+Kolkata,36-45,Female,Shopping,Morning (7-9 AM),Bus,10.91,46,2,566.77,283.38,68,1
+Chennai,46-60,Other,College,Night (8-11 PM),Walking,34.91,181,1,0.0,0.0,502,1
+Hyderabad,36-45,Male,Shopping,Afternoon (12-2 PM),Shared Cab,3.35,18,4,358.3,89.58,13,0
+Kolkata,46-60,Other,Work,Evening (5-8 PM),Metro,3.51,15,4,96.36,24.09,31,1
+Delhi,18-25,Other,Healthcare,Evening (5-8 PM),Car (CNG),27.14,102,1,2519.59,2519.59,283,0
+Kolkata,26-35,Female,Shopping,Night (8-11 PM),Car (CNG),1.36,6,1,116.49,116.49,12,0
+Ahmedabad,18-25,Female,Healthcare,Morning (7-9 AM),Electric Car,21.01,78,1,840.48,840.48,49,1
+Delhi,36-45,Female,Work,Night (8-11 PM),Shared Cab,5.82,24,2,560.1,280.05,51,0
+Ahmedabad,18-25,Other,College,Afternoon (12-2 PM),Bus,3.28,16,1,149.07,149.07,43,1
+Bangalore,26-35,Male,Healthcare,Night (8-11 PM),Cycling,6.44,38,2,0.0,0.0,80,1
+Mumbai,26-35,Male,Shopping,Morning (7-9 AM),Shared Cab,21.88,100,4,2055.55,513.89,45,0
+Delhi,46-60,Other,Shopping,Night (8-11 PM),Cycling,7.36,30,3,0.0,0.0,79,1
+Kolkata,36-45,Other,Leisure,Morning (7-9 AM),Walking,4.88,20,2,0.0,0.0,61,1
+Bangalore,46-60,Other,College,Night (8-11 PM),Bus,5.01,16,2,240.75,120.38,43,1
+Kolkata,46-60,Female,College,Afternoon (12-2 PM),Bike/Scooter,17.55,100,2,1414.5,707.25,162,0
+Pune,46-60,Other,Leisure,Night (8-11 PM),E-Bike,22.06,129,4,473.45,118.36,83,1
+Kolkata,18-25,Male,Shopping,Morning (7-9 AM),Electric Car,17.72,72,1,738.59,738.59,74,1
+Hyderabad,18-25,Other,Work,Evening (5-8 PM),Auto Rickshaw,19.28,79,4,1620.06,405.01,176,0
+Pune,18-25,Other,College,Evening (5-8 PM),Cycling,28.97,145,2,0.0,0.0,431,1
+Mumbai,26-35,Male,Leisure,Evening (5-8 PM),E-Bike,9.94,28,1,213.2,213.2,120,1
+Kolkata,36-45,Other,Leisure,Afternoon (12-2 PM),Bike/Scooter,21.95,117,1,1856.04,1856.04,207,0
+Pune,46-60,Male,Shopping,Afternoon (12-2 PM),Shared Cab,10.95,64,1,1110.93,1110.93,41,0
+Bangalore,36-45,Other,Healthcare,Night (8-11 PM),Auto Rickshaw,5.97,20,4,518.18,129.54,50,0
+Ahmedabad,36-45,Other,Shopping,Night (8-11 PM),Car (CNG),22.54,64,1,2182.82,2182.82,196,0
+Ahmedabad,46-60,Other,Shopping,Morning (7-9 AM),Bus,20.79,114,1,1116.2,1116.2,239,1
+Kolkata,36-45,Other,Leisure,Afternoon (12-2 PM),Auto Rickshaw,33.92,144,3,3251.14,1083.71,433,0
+Ahmedabad,26-35,Female,Healthcare,Morning (7-9 AM),Bus,31.4,84,4,1652.35,413.09,69,1
+Kolkata,36-45,Male,Shopping,Evening (5-8 PM),Auto Rickshaw,34.85,195,3,3393.32,1131.11,142,0
+Delhi,26-35,Female,Work,Morning (7-9 AM),Bus,23.59,63,3,1214.63,404.88,270,1
+Mumbai,36-45,Male,Healthcare,Afternoon (12-2 PM),Auto Rickshaw,17.21,57,4,1435.12,358.78,36,0
+Ahmedabad,36-45,Female,College,Night (8-11 PM),Car (CNG),8.78,47,1,725.3,725.3,29,0
+Bangalore,26-35,Female,Shopping,Afternoon (12-2 PM),Electric Car,34.76,151,1,1291.08,1291.08,73,1
+Bangalore,18-25,Other,Healthcare,Evening (5-8 PM),Metro,21.95,72,1,542.43,542.43,84,1
+Kolkata,36-45,Other,Work,Evening (5-8 PM),Bus,27.9,133,2,1324.63,662.32,257,1
+Chennai,26-35,Female,Healthcare,Morning (7-9 AM),Cycling,21.64,84,1,0.0,0.0,264,1
+Chennai,36-45,Male,Healthcare,Night (8-11 PM),E-Bike,22.69,127,1,414.87,414.87,336,1
+Pune,18-25,Male,Shopping,Afternoon (12-2 PM),Cycling,24.22,141,1,0.0,0.0,54,1
+Mumbai,46-60,Female,Healthcare,Morning (7-9 AM),Car (Petrol),33.26,117,1,5538.83,5538.83,375,0
+Bangalore,46-60,Other,Work,Evening (5-8 PM),E-Auto,3.84,22,2,105.5,52.75,34,1
+Kolkata,18-25,Female,College,Morning (7-9 AM),Shared Cab,33.42,112,4,3167.31,791.83,117,0
+Mumbai,36-45,Male,Shopping,Afternoon (12-2 PM),Shared Cab,5.67,24,3,511.59,170.53,50,0
+Hyderabad,18-25,Female,Leisure,Morning (7-9 AM),Shared Cab,31.14,81,4,3283.05,820.76,172,0
+Ahmedabad,36-45,Male,Leisure,Morning (7-9 AM),E-Bike,18.37,101,2,334.73,167.37,125,1
+Chennai,36-45,Female,College,Afternoon (12-2 PM),Shared Cab,18.3,101,2,1663.12,831.56,48,0
+Mumbai,46-60,Other,Shopping,Evening (5-8 PM),Cycling,28.31,136,2,0.0,0.0,175,1
+Delhi,18-25,Female,Work,Night (8-11 PM),Walking,13.68,77,2,0.0,0.0,67,1
+Hyderabad,36-45,Other,Leisure,Afternoon (12-2 PM),E-Auto,12.13,31,2,367.76,183.88,70,1
+Ahmedabad,26-35,Male,Work,Night (8-11 PM),Bus,21.12,110,2,1054.6,527.3,243,1
+Mumbai,18-25,Other,Healthcare,Evening (5-8 PM),Auto Rickshaw,19.41,96,1,1794.4,1794.4,279,0
+Delhi,26-35,Other,Shopping,Morning (7-9 AM),Auto Rickshaw,19.01,80,1,1621.31,1621.31,278,0
+Mumbai,18-25,Other,Work,Afternoon (12-2 PM),Auto Rickshaw,31.51,156,3,2847.11,949.04,251,0
+Kolkata,36-45,Female,Shopping,Night (8-11 PM),Car (CNG),21.12,102,1,1734.4,1734.4,78,0
+Pune,18-25,Male,Work,Afternoon (12-2 PM),Bus,16.39,95,2,775.84,387.92,199,1
+Ahmedabad,46-60,Female,Work,Morning (7-9 AM),E-Bike,11.68,44,2,215.88,107.94,92,1
+Bangalore,36-45,Male,Work,Afternoon (12-2 PM),Electric Car,11.34,52,1,472.17,472.17,54,1
+Pune,46-60,Female,Leisure,Afternoon (12-2 PM),Metro,18.46,63,2,477.85,238.93,44,1
+Delhi,26-35,Male,College,Night (8-11 PM),E-Bike,4.46,13,1,94.44,94.44,57,1
+Pune,18-25,Male,Work,Afternoon (12-2 PM),Electric Car,22.43,102,1,923.16,923.16,120,1
+Ahmedabad,46-60,Male,College,Night (8-11 PM),Bike/Scooter,4.13,22,1,353.35,353.35,11,0
+Kolkata,36-45,Female,Healthcare,Afternoon (12-2 PM),E-Bike,2.0,6,2,41.47,20.73,28,1
+Mumbai,46-60,Male,Work,Evening (5-8 PM),Walking,22.05,78,4,0.0,0.0,297,1
+Kolkata,18-25,Female,Shopping,Night (8-11 PM),Bike/Scooter,15.25,81,2,1254.81,627.4,156,0
+Ahmedabad,26-35,Male,Shopping,Morning (7-9 AM),Bus,32.03,124,2,1602.27,801.13,75,1
+Ahmedabad,26-35,Female,Leisure,Morning (7-9 AM),Cycling,13.15,44,2,0.0,0.0,43,1
+Chennai,36-45,Other,Shopping,Morning (7-9 AM),Walking,29.78,111,2,0.0,0.0,128,1
+Pune,26-35,Female,Work,Morning (7-9 AM),Walking,20.16,64,4,0.0,0.0,182,1
+Mumbai,26-35,Male,Shopping,Afternoon (12-2 PM),Auto Rickshaw,21.46,90,3,1745.96,581.99,299,0
+Pune,36-45,Male,Shopping,Night (8-11 PM),Car (Petrol),1.75,10,1,302.65,302.65,21,0
+Delhi,46-60,Other,Shopping,Afternoon (12-2 PM),Bus,11.26,34,4,522.06,130.51,138,1
+Pune,18-25,Other,Leisure,Night (8-11 PM),Auto Rickshaw,23.63,90,3,2260.45,753.48,86,0
+Mumbai,18-25,Female,College,Evening (5-8 PM),Bike/Scooter,21.48,126,2,1863.1,931.55,222,0
+Delhi,36-45,Female,Work,Evening (5-8 PM),Auto Rickshaw,12.79,60,1,1109.55,1109.55,162,0
+Chennai,46-60,Other,Healthcare,Afternoon (12-2 PM),Auto Rickshaw,24.57,129,1,2145.17,2145.17,65,0
+Kolkata,26-35,Male,Healthcare,Morning (7-9 AM),E-Bike,30.98,118,4,601.16,150.29,380,1
+Mumbai,46-60,Male,Work,Morning (7-9 AM),E-Auto,1.68,5,3,47.99,16.0,7,1
+Pune,26-35,Other,Healthcare,Afternoon (12-2 PM),Walking,34.5,171,4,0.0,0.0,492,1
+Mumbai,36-45,Other,Shopping,Evening (5-8 PM),Car (CNG),12.26,48,1,1208.09,1208.09,113,0
+Chennai,36-45,Male,Healthcare,Morning (7-9 AM),Car (CNG),2.69,15,1,245.58,245.58,11,0
+Hyderabad,36-45,Male,Healthcare,Morning (7-9 AM),Electric Car,22.25,63,1,886.5,886.5,104,1
+Hyderabad,46-60,Female,College,Night (8-11 PM),Metro,17.01,58,4,458.83,114.71,75,1
+Mumbai,18-25,Male,Shopping,Night (8-11 PM),E-Auto,15.95,87,1,455.86,455.86,63,1
+Chennai,26-35,Female,Shopping,Morning (7-9 AM),Cycling,3.07,13,4,0.0,0.0,29,1
+Kolkata,46-60,Male,College,Afternoon (12-2 PM),Shared Cab,2.18,9,2,221.11,110.56,8,0
+Chennai,26-35,Other,Shopping,Evening (5-8 PM),Bike/Scooter,2.45,12,2,179.47,89.73,37,0
+Delhi,46-60,Male,Leisure,Night (8-11 PM),Car (CNG),14.2,52,1,1251.76,1251.76,79,0
+Delhi,18-25,Female,Leisure,Evening (5-8 PM),Metro,6.09,28,1,154.28,154.28,85,1
+Kolkata,46-60,Male,Leisure,Night (8-11 PM),E-Auto,14.02,65,1,419.39,419.39,59,1
+Mumbai,36-45,Male,Shopping,Evening (5-8 PM),Metro,31.25,104,4,754.92,188.73,437,1
+Hyderabad,46-60,Female,Shopping,Night (8-11 PM),E-Auto,29.66,145,2,953.55,476.77,111,1
+Delhi,36-45,Male,Leisure,Afternoon (12-2 PM),Auto Rickshaw,16.02,63,4,1561.02,390.25,190,0
+Delhi,26-35,Male,College,Morning (7-9 AM),E-Auto,25.13,131,1,739.33,739.33,107,1
+Ahmedabad,46-60,Other,Work,Morning (7-9 AM),Car (Petrol),32.21,111,1,5699.8,5699.8,409,0
+Chennai,36-45,Female,College,Evening (5-8 PM),Bus,17.62,103,4,871.5,217.88,170,1
+Delhi,26-35,Other,College,Evening (5-8 PM),E-Auto,1.93,11,2,52.68,26.34,25,1
+Kolkata,26-35,Other,College,Morning (7-9 AM),Cycling,1.68,9,1,0.0,0.0,14,1
+Chennai,46-60,Female,Healthcare,Evening (5-8 PM),E-Auto,21.68,108,3,708.03,236.01,163,1
+Chennai,36-45,Other,Leisure,Evening (5-8 PM),E-Bike,11.27,53,1,226.33,226.33,24,1
+Hyderabad,36-45,Female,Shopping,Afternoon (12-2 PM),Electric Car,4.68,28,1,170.87,170.87,48,1
+Bangalore,26-35,Other,Work,Night (8-11 PM),Cycling,27.03,144,4,0.0,0.0,286,1
+Hyderabad,26-35,Other,Leisure,Night (8-11 PM),E-Auto,31.83,162,2,936.68,468.34,206,1
+Pune,46-60,Male,Shopping,Afternoon (12-2 PM),Cycling,11.21,54,2,0.0,0.0,65,1
+Pune,36-45,Female,Shopping,Evening (5-8 PM),Electric Car,4.04,21,1,156.92,156.92,24,1
+Ahmedabad,18-25,Female,College,Morning (7-9 AM),Car (CNG),17.0,77,1,1642.12,1642.12,243,0
+Kolkata,36-45,Female,Leisure,Night (8-11 PM),Cycling,11.14,61,2,0.0,0.0,166,1
+Bangalore,26-35,Female,Work,Morning (7-9 AM),Bus,30.32,84,3,1419.08,473.03,309,1
+Ahmedabad,18-25,Male,Leisure,Night (8-11 PM),E-Auto,8.12,37,2,256.93,128.47,68,1
+Kolkata,18-25,Female,Leisure,Afternoon (12-2 PM),Metro,15.59,39,2,387.99,194.0,179,1
+Mumbai,36-45,Male,Work,Night (8-11 PM),Electric Car,1.14,4,1,47.73,47.73,15,1
+Hyderabad,36-45,Female,College,Evening (5-8 PM),Bike/Scooter,3.22,19,4,234.2,58.55,37,0
+Ahmedabad,26-35,Other,College,Afternoon (12-2 PM),Bus,26.5,150,4,1236.19,309.05,60,1
+Mumbai,36-45,Other,Leisure,Morning (7-9 AM),Walking,18.16,91,1,0.0,0.0,125,1
+Mumbai,46-60,Female,Work,Evening (5-8 PM),Electric Car,4.68,12,1,199.78,199.78,16,1
+Ahmedabad,18-25,Other,Leisure,Evening (5-8 PM),Shared Cab,6.21,29,3,645.24,215.08,46,0
+Bangalore,18-25,Female,College,Afternoon (12-2 PM),Metro,29.24,147,1,673.24,673.24,166,1
+Hyderabad,46-60,Male,Healthcare,Evening (5-8 PM),Cycling,34.09,134,2,0.0,0.0,86,1
+Chennai,46-60,Male,Work,Morning (7-9 AM),Car (Petrol),1.43,4,1,223.12,223.12,14,0
+Delhi,18-25,Male,Work,Evening (5-8 PM),E-Auto,22.91,136,3,681.36,227.12,184,1
+Pune,18-25,Male,College,Afternoon (12-2 PM),Electric Car,11.63,33,1,487.39,487.39,138,1
+Pune,36-45,Male,Work,Night (8-11 PM),Bus,31.41,108,1,1713.44,1713.44,215,1
+Kolkata,26-35,Male,College,Morning (7-9 AM),E-Bike,10.24,56,4,200.12,50.03,107,1
+Bangalore,26-35,Other,Healthcare,Evening (5-8 PM),Car (CNG),15.14,80,1,1387.33,1387.33,164,0
+Mumbai,46-60,Male,Healthcare,Night (8-11 PM),Electric Car,30.92,174,1,1293.02,1293.02,256,1
+Mumbai,26-35,Other,Shopping,Morning (7-9 AM),Car (CNG),9.89,49,1,857.03,857.03,107,0
+Kolkata,26-35,Other,Leisure,Morning (7-9 AM),Electric Car,25.71,124,1,1024.68,1024.68,266,1
+Mumbai,26-35,Male,Healthcare,Evening (5-8 PM),Electric Car,32.77,136,1,1312.26,1312.26,277,1
+Chennai,26-35,Male,Healthcare,Night (8-11 PM),Bus,33.98,111,4,1546.21,386.55,246,1
+Ahmedabad,18-25,Male,Healthcare,Night (8-11 PM),Car (CNG),30.12,88,1,2682.1,2682.1,255,0
+Mumbai,26-35,Other,Healthcare,Evening (5-8 PM),Cycling,19.67,104,3,0.0,0.0,267,1
+Pune,46-60,Other,Shopping,Night (8-11 PM),Car (Petrol),28.76,105,1,5225.89,5225.89,344,0
+Delhi,36-45,Other,Leisure,Evening (5-8 PM),Car (CNG),26.82,99,1,2279.47,2279.47,343,0
+Delhi,46-60,Male,Shopping,Afternoon (12-2 PM),Car (Petrol),31.49,169,1,5345.19,5345.19,367,0
+Chennai,36-45,Male,Healthcare,Morning (7-9 AM),Car (CNG),32.63,134,1,2873.79,2873.79,397,0
+Delhi,18-25,Other,Healthcare,Night (8-11 PM),E-Bike,16.55,71,4,336.91,84.23,34,1
+Bangalore,36-45,Other,Healthcare,Night (8-11 PM),Shared Cab,20.67,61,4,2162.29,540.57,218,0
+Chennai,36-45,Other,Leisure,Evening (5-8 PM),E-Auto,14.53,51,2,422.2,211.1,55,1
+Chennai,26-35,Other,Leisure,Evening (5-8 PM),Auto Rickshaw,8.13,40,2,763.07,381.54,120,0
+Delhi,36-45,Female,Work,Morning (7-9 AM),Bus,20.12,117,4,1022.66,255.66,217,1
+Mumbai,36-45,Male,Work,Evening (5-8 PM),Metro,5.94,19,2,153.56,76.78,88,1
+Chennai,46-60,Male,Leisure,Evening (5-8 PM),Cycling,2.1,6,2,0.0,0.0,24,1
+Mumbai,18-25,Male,Shopping,Afternoon (12-2 PM),Metro,14.18,84,3,386.88,128.96,206,1
+Ahmedabad,26-35,Female,Healthcare,Afternoon (12-2 PM),Auto Rickshaw,31.99,152,2,2996.93,1498.46,387,0
+Delhi,36-45,Male,College,Evening (5-8 PM),Bike/Scooter,33.72,98,1,2824.43,2824.43,255,0
+Mumbai,36-45,Female,Leisure,Evening (5-8 PM),Bus,16.86,45,3,916.76,305.59,165,1
+Delhi,26-35,Female,Leisure,Night (8-11 PM),Shared Cab,11.81,37,1,1114.86,1114.86,144,0
+Delhi,46-60,Other,Work,Morning (7-9 AM),Bus,8.52,31,3,401.58,133.86,50,1
+Pune,36-45,Female,Work,Night (8-11 PM),E-Bike,9.17,52,2,188.62,94.31,133,1
+Hyderabad,46-60,Female,Work,Evening (5-8 PM),Cycling,25.62,110,3,0.0,0.0,223,1
+Chennai,26-35,Other,College,Night (8-11 PM),Bus,18.47,57,1,1006.28,1006.28,187,1
+Delhi,18-25,Other,College,Morning (7-9 AM),Auto Rickshaw,19.28,114,4,1805.56,451.39,201,0
+Ahmedabad,26-35,Female,Healthcare,Night (8-11 PM),Shared Cab,12.28,33,3,1126.7,375.57,114,0
+Ahmedabad,18-25,Other,Leisure,Morning (7-9 AM),Electric Car,14.75,57,1,568.34,568.34,52,1
+Mumbai,36-45,Other,Work,Evening (5-8 PM),Shared Cab,29.84,127,3,2899.08,966.36,365,0
+Ahmedabad,46-60,Other,Shopping,Afternoon (12-2 PM),Metro,14.43,60,2,372.35,186.18,54,1
+Hyderabad,18-25,Other,Leisure,Afternoon (12-2 PM),Electric Car,31.16,172,1,1362.41,1362.41,325,1
+Delhi,36-45,Male,Shopping,Afternoon (12-2 PM),Car (Petrol),1.17,5,1,202.74,202.74,17,0
+Kolkata,36-45,Male,Work,Afternoon (12-2 PM),Electric Car,29.95,94,1,1112.33,1112.33,300,1
+Mumbai,26-35,Other,Leisure,Night (8-11 PM),Cycling,16.68,59,1,0.0,0.0,88,1
+Pune,36-45,Female,Healthcare,Evening (5-8 PM),Bus,5.36,15,1,276.33,276.33,73,1
+Hyderabad,26-35,Male,Shopping,Afternoon (12-2 PM),Shared Cab,20.86,79,3,2113.35,704.45,302,0
+Chennai,36-45,Female,Healthcare,Night (8-11 PM),Shared Cab,26.15,142,2,2581.59,1290.8,283,0
+Pune,26-35,Other,College,Evening (5-8 PM),E-Auto,17.56,84,1,485.59,485.59,227,1
+Delhi,46-60,Other,College,Morning (7-9 AM),Shared Cab,3.56,15,1,321.73,321.73,45,0
+Hyderabad,26-35,Other,Shopping,Afternoon (12-2 PM),Cycling,31.4,150,2,0.0,0.0,212,1
+Ahmedabad,26-35,Other,College,Night (8-11 PM),Cycling,18.35,78,2,0.0,0.0,239,1
+Bangalore,46-60,Female,Work,Afternoon (12-2 PM),Bike/Scooter,20.26,112,2,1642.13,821.07,234,0
+Ahmedabad,36-45,Female,Healthcare,Night (8-11 PM),Auto Rickshaw,3.14,8,2,275.22,137.61,27,0
+Mumbai,36-45,Other,Shopping,Afternoon (12-2 PM),Car (Petrol),34.34,170,1,5632.39,5632.39,301,0
+Kolkata,36-45,Female,College,Night (8-11 PM),Electric Car,13.87,78,1,564.53,564.53,42,1
+Pune,26-35,Male,Leisure,Evening (5-8 PM),Bus,17.55,81,2,874.36,437.18,135,1
+Chennai,46-60,Female,Work,Night (8-11 PM),Bike/Scooter,7.35,37,1,571.8,571.8,78,0
+Ahmedabad,26-35,Other,Leisure,Afternoon (12-2 PM),E-Bike,8.16,44,1,152.14,152.14,42,1
+Bangalore,26-35,Other,Healthcare,Morning (7-9 AM),Electric Car,18.43,56,1,794.82,794.82,77,1
+Hyderabad,26-35,Female,Leisure,Afternoon (12-2 PM),Car (CNG),8.36,35,1,768.43,768.43,69,0
+Bangalore,18-25,Male,Healthcare,Night (8-11 PM),Walking,23.43,118,3,0.0,0.0,328,1
+Bangalore,26-35,Other,Work,Afternoon (12-2 PM),Car (CNG),1.56,9,1,141.04,141.04,17,0
+Ahmedabad,26-35,Other,Leisure,Morning (7-9 AM),Walking,21.39,93,1,0.0,0.0,69,1
+Kolkata,46-60,Female,Shopping,Morning (7-9 AM),Cycling,15.3,76,4,0.0,0.0,76,1
+Kolkata,46-60,Female,College,Morning (7-9 AM),Bike/Scooter,9.65,55,1,813.05,813.05,55,0
+Mumbai,36-45,Female,Shopping,Morning (7-9 AM),Walking,18.77,72,2,0.0,0.0,205,1
+Bangalore,36-45,Other,Healthcare,Afternoon (12-2 PM),Metro,23.15,127,4,550.23,137.56,216,1
+Kolkata,36-45,Other,Shopping,Night (8-11 PM),Cycling,27.65,105,4,0.0,0.0,147,1
+Bangalore,18-25,Male,Leisure,Night (8-11 PM),Electric Car,5.05,26,1,191.08,191.08,72,1
+Pune,18-25,Male,College,Night (8-11 PM),Cycling,21.88,59,4,0.0,0.0,318,1
+Kolkata,46-60,Female,Leisure,Evening (5-8 PM),Car (CNG),3.18,9,1,270.27,270.27,8,0
+Mumbai,26-35,Other,College,Morning (7-9 AM),Bike/Scooter,22.77,73,3,1799.37,599.79,103,0
+Pune,36-45,Other,Healthcare,Night (8-11 PM),Auto Rickshaw,23.27,65,3,2293.53,764.51,282,0
+Chennai,36-45,Female,Shopping,Afternoon (12-2 PM),Cycling,1.52,9,3,0.0,0.0,17,1
+Chennai,18-25,Other,Shopping,Evening (5-8 PM),E-Bike,32.61,111,4,661.97,165.49,280,1
+Delhi,46-60,Other,Healthcare,Afternoon (12-2 PM),Cycling,33.53,179,3,0.0,0.0,370,1
+Pune,18-25,Female,College,Afternoon (12-2 PM),E-Bike,24.17,133,4,521.74,130.44,85,1
+Pune,18-25,Female,Shopping,Morning (7-9 AM),Metro,33.49,85,3,840.01,280.0,175,1
+Bangalore,26-35,Female,College,Afternoon (12-2 PM),E-Bike,11.67,53,2,220.26,110.13,167,1
+Chennai,18-25,Male,Work,Night (8-11 PM),E-Auto,8.03,27,3,226.58,75.53,32,1
+Mumbai,36-45,Female,College,Evening (5-8 PM),Cycling,33.57,128,3,0.0,0.0,282,1
+Kolkata,18-25,Other,Shopping,Night (8-11 PM),Auto Rickshaw,26.51,115,4,2208.51,552.13,218,0
+Bangalore,26-35,Female,Leisure,Morning (7-9 AM),E-Bike,34.2,141,1,711.12,711.12,74,1
+Pune,36-45,Female,College,Night (8-11 PM),Bus,21.83,96,2,1039.04,519.52,120,1
+Kolkata,26-35,Other,College,Afternoon (12-2 PM),Auto Rickshaw,15.25,58,4,1441.73,360.43,86,0
+Delhi,26-35,Female,Work,Afternoon (12-2 PM),Shared Cab,10.18,41,4,964.21,241.05,46,0
+Kolkata,36-45,Female,Leisure,Morning (7-9 AM),E-Bike,5.57,26,3,120.16,40.05,68,1
+Kolkata,18-25,Female,Shopping,Evening (5-8 PM),Car (CNG),24.48,131,1,2009.33,2009.33,201,0
+Pune,36-45,Other,Leisure,Afternoon (12-2 PM),Bus,20.05,68,1,1089.08,1089.08,147,1
+Bangalore,46-60,Other,Shopping,Night (8-11 PM),E-Auto,13.07,55,4,405.68,101.42,177,1
+Bangalore,18-25,Male,College,Evening (5-8 PM),Bike/Scooter,22.78,91,4,1978.6,494.65,297,0
+Chennai,46-60,Female,Leisure,Night (8-11 PM),Bus,11.77,40,4,563.94,140.99,65,1
+Kolkata,18-25,Male,College,Night (8-11 PM),Bike/Scooter,7.25,37,3,524.68,174.89,103,0
+Delhi,46-60,Other,Work,Morning (7-9 AM),Car (CNG),3.17,14,1,306.91,306.91,7,0
+Hyderabad,36-45,Female,College,Afternoon (12-2 PM),Walking,6.28,35,3,0.0,0.0,31,1
+Bangalore,46-60,Other,Shopping,Night (8-11 PM),Car (Petrol),2.2,13,1,363.29,363.29,29,0
+Bangalore,36-45,Female,Healthcare,Afternoon (12-2 PM),Shared Cab,19.34,79,4,1969.13,492.28,170,0
+Delhi,26-35,Female,Shopping,Night (8-11 PM),E-Bike,11.47,35,1,225.37,225.37,23,1
+Mumbai,36-45,Other,College,Morning (7-9 AM),Shared Cab,32.35,135,1,3524.18,3524.18,387,0
+Pune,46-60,Female,College,Evening (5-8 PM),Auto Rickshaw,15.0,58,2,1366.35,683.17,169,0
+Delhi,36-45,Female,College,Morning (7-9 AM),Metro,22.26,118,3,558.35,186.12,127,1
+Bangalore,46-60,Male,Shopping,Morning (7-9 AM),Bike/Scooter,10.85,51,3,891.76,297.25,121,0
+Bangalore,26-35,Other,Healthcare,Morning (7-9 AM),Car (Petrol),33.97,201,1,5222.97,5222.97,193,0
+Chennai,46-60,Female,Healthcare,Morning (7-9 AM),Car (CNG),6.12,23,1,550.09,550.09,37,0
+Pune,18-25,Other,Healthcare,Afternoon (12-2 PM),Car (CNG),29.68,80,1,2912.49,2912.49,359,0
+Chennai,46-60,Male,Work,Afternoon (12-2 PM),E-Auto,28.79,84,2,920.4,460.2,202,1
+Ahmedabad,36-45,Female,College,Morning (7-9 AM),Shared Cab,27.21,162,4,2732.5,683.12,192,0
+Delhi,26-35,Male,College,Night (8-11 PM),E-Auto,17.36,65,1,499.84,499.84,230,1
+Pune,18-25,Male,Leisure,Night (8-11 PM),Car (Petrol),6.69,20,1,1086.37,1086.37,82,0
+Bangalore,18-25,Male,Shopping,Afternoon (12-2 PM),Bus,27.21,116,3,1292.13,430.71,384,1
+Delhi,46-60,Other,College,Morning (7-9 AM),Bike/Scooter,17.59,78,3,1355.62,451.87,219,0
+Kolkata,46-60,Male,Leisure,Afternoon (12-2 PM),Bus,25.63,68,4,1217.6,304.4,238,1
+Pune,26-35,Female,Shopping,Evening (5-8 PM),Bus,25.9,140,2,1236.81,618.4,75,1
+Pune,36-45,Other,College,Evening (5-8 PM),E-Bike,1.02,4,2,20.96,10.48,14,1
+Delhi,26-35,Other,Shopping,Evening (5-8 PM),Electric Car,33.88,107,1,1441.68,1441.68,369,1
+Kolkata,26-35,Male,Work,Afternoon (12-2 PM),Electric Car,11.95,57,1,439.4,439.4,31,1
+Delhi,36-45,Male,Shopping,Afternoon (12-2 PM),E-Bike,7.51,36,4,136.14,34.03,79,1
+Delhi,18-25,Female,Work,Evening (5-8 PM),Car (Petrol),32.63,138,1,5223.97,5223.97,443,0
+Kolkata,36-45,Male,College,Morning (7-9 AM),Bus,28.0,130,1,1276.32,1276.32,323,1
+Delhi,26-35,Other,Leisure,Night (8-11 PM),Shared Cab,8.85,28,2,864.7,432.35,83,0
+Delhi,18-25,Male,College,Night (8-11 PM),Electric Car,20.6,102,1,852.76,852.76,156,1
+Pune,36-45,Other,Shopping,Evening (5-8 PM),Electric Car,6.38,26,1,280.64,280.64,42,1
+Kolkata,26-35,Female,Leisure,Evening (5-8 PM),Electric Car,15.64,72,1,653.86,653.86,146,1
+Pune,26-35,Female,Work,Evening (5-8 PM),E-Bike,16.21,82,3,317.53,105.84,158,1
+Chennai,26-35,Male,Work,Night (8-11 PM),Auto Rickshaw,30.09,162,3,2449.04,816.35,420,0
+Pune,36-45,Male,Leisure,Night (8-11 PM),Bike/Scooter,5.71,26,2,444.66,222.33,30,0
+Chennai,18-25,Other,Shopping,Morning (7-9 AM),Shared Cab,3.62,15,4,349.31,87.33,46,0
+Kolkata,46-60,Female,Work,Afternoon (12-2 PM),Car (CNG),27.52,101,1,2685.78,2685.78,370,0
+Mumbai,26-35,Female,Leisure,Afternoon (12-2 PM),Electric Car,27.43,98,1,1071.41,1071.41,70,1
+Bangalore,18-25,Male,Healthcare,Evening (5-8 PM),Car (Petrol),23.9,141,1,4467.16,4467.16,282,0
+Kolkata,36-45,Male,Healthcare,Night (8-11 PM),Bike/Scooter,5.49,25,1,402.53,402.53,50,0
+Bangalore,26-35,Male,Work,Evening (5-8 PM),Bike/Scooter,17.35,67,2,1304.19,652.1,161,0
+Kolkata,36-45,Male,Shopping,Evening (5-8 PM),Bus,24.28,70,4,1232.46,308.12,182,1
+Mumbai,46-60,Male,College,Afternoon (12-2 PM),E-Auto,6.75,36,4,196.41,49.1,68,1
+Pune,26-35,Female,Work,Evening (5-8 PM),Bike/Scooter,26.76,77,1,2291.84,2291.84,138,0
+Delhi,36-45,Other,Healthcare,Afternoon (12-2 PM),E-Auto,16.3,53,2,442.32,221.16,76,1
+Mumbai,26-35,Other,Leisure,Evening (5-8 PM),Metro,20.82,55,2,537.52,268.76,58,1
+Mumbai,36-45,Male,Work,Evening (5-8 PM),E-Bike,23.26,90,3,419.46,139.82,247,1
+Kolkata,18-25,Male,College,Night (8-11 PM),Auto Rickshaw,34.31,171,3,3093.17,1031.06,285,0
+Mumbai,26-35,Male,Shopping,Evening (5-8 PM),Car (Petrol),9.41,35,1,1609.11,1609.11,67,0
+Pune,18-25,Other,Shopping,Night (8-11 PM),Electric Car,11.28,67,1,495.96,495.96,63,1
+Mumbai,18-25,Other,Healthcare,Afternoon (12-2 PM),Cycling,33.27,123,4,0.0,0.0,351,1
+Kolkata,26-35,Male,College,Afternoon (12-2 PM),Auto Rickshaw,20.48,74,3,1816.09,605.36,161,0
+Bangalore,26-35,Other,Leisure,Afternoon (12-2 PM),E-Auto,24.41,139,4,790.69,197.67,365,1
+Pune,26-35,Other,Work,Evening (5-8 PM),Car (CNG),19.95,58,1,1956.59,1956.59,122,0
+Kolkata,26-35,Male,College,Afternoon (12-2 PM),Metro,11.31,61,3,296.64,98.88,45,1
+Mumbai,18-25,Female,Work,Night (8-11 PM),Walking,21.98,102,2,0.0,0.0,110,1
+Bangalore,46-60,Female,College,Afternoon (12-2 PM),Cycling,29.77,142,2,0.0,0.0,389,1
+Chennai,26-35,Other,College,Afternoon (12-2 PM),Auto Rickshaw,2.1,5,3,199.0,66.33,30,0
+Delhi,46-60,Male,Healthcare,Night (8-11 PM),Bike/Scooter,32.52,180,4,2854.28,713.57,356,0
+Mumbai,46-60,Female,Work,Afternoon (12-2 PM),Walking,26.0,93,1,0.0,0.0,228,1
+Kolkata,46-60,Female,Shopping,Evening (5-8 PM),Shared Cab,2.33,12,1,227.75,227.75,10,0
+Ahmedabad,46-60,Male,Leisure,Morning (7-9 AM),Bike/Scooter,15.36,41,2,1256.6,628.3,123,0
+Bangalore,18-25,Male,Healthcare,Afternoon (12-2 PM),Walking,32.89,98,4,0.0,0.0,204,1
+Ahmedabad,18-25,Male,Work,Night (8-11 PM),Car (CNG),9.5,54,1,887.78,887.78,117,0
+Pune,26-35,Female,Leisure,Night (8-11 PM),Car (CNG),18.81,99,1,1653.65,1653.65,163,0
+Mumbai,26-35,Male,Work,Night (8-11 PM),Bike/Scooter,32.02,154,2,2595.15,1297.58,132,0
+Hyderabad,26-35,Male,Work,Evening (5-8 PM),E-Auto,25.83,91,2,846.34,423.17,91,1
+Mumbai,46-60,Female,Healthcare,Night (8-11 PM),E-Bike,17.92,95,4,358.3,89.58,91,1
+Delhi,26-35,Male,Shopping,Morning (7-9 AM),Walking,21.4,94,2,0.0,0.0,56,1
+Bangalore,18-25,Male,Healthcare,Afternoon (12-2 PM),Car (Petrol),23.68,84,1,4297.74,4297.74,331,0
+Bangalore,26-35,Female,Leisure,Evening (5-8 PM),Electric Car,10.67,53,1,440.54,440.54,101,1
+Mumbai,46-60,Other,Work,Evening (5-8 PM),Car (CNG),27.13,153,1,2355.18,2355.18,344,0
+Ahmedabad,26-35,Other,Work,Morning (7-9 AM),Bike/Scooter,5.15,19,4,441.62,110.41,45,0
+Delhi,36-45,Female,Leisure,Evening (5-8 PM),E-Bike,25.62,135,3,523.14,174.38,193,1
+Bangalore,26-35,Other,Shopping,Afternoon (12-2 PM),Walking,20.13,95,4,0.0,0.0,252,1
+Mumbai,46-60,Female,Work,Evening (5-8 PM),Car (CNG),1.82,5,1,167.91,167.91,24,0
+Pune,18-25,Female,Shopping,Evening (5-8 PM),Cycling,28.41,135,3,0.0,0.0,151,1
+Mumbai,18-25,Male,College,Evening (5-8 PM),Car (CNG),24.32,122,1,2119.35,2119.35,243,0
+Pune,26-35,Other,Healthcare,Evening (5-8 PM),Electric Car,17.29,45,1,688.07,688.07,65,1
+Ahmedabad,18-25,Male,Leisure,Evening (5-8 PM),Metro,32.54,141,3,741.26,247.09,300,1
+Pune,26-35,Other,Leisure,Night (8-11 PM),Car (CNG),33.97,89,1,2923.06,2923.06,502,0
+Bangalore,36-45,Female,Work,Night (8-11 PM),Walking,4.97,18,3,0.0,0.0,56,1
+Chennai,36-45,Male,College,Morning (7-9 AM),Bus,16.36,53,3,891.74,297.25,70,1
+Ahmedabad,46-60,Other,Leisure,Evening (5-8 PM),Cycling,1.85,8,2,0.0,0.0,12,1
+Pune,18-25,Female,Healthcare,Morning (7-9 AM),Bike/Scooter,27.16,161,2,1998.22,999.11,127,0
+Mumbai,18-25,Male,Leisure,Evening (5-8 PM),E-Auto,32.7,150,1,1017.7,1017.7,207,1
+Mumbai,36-45,Other,Shopping,Night (8-11 PM),Walking,26.79,87,2,0.0,0.0,121,1
+Delhi,36-45,Other,Shopping,Evening (5-8 PM),E-Auto,6.08,16,1,174.14,174.14,28,1
+Bangalore,36-45,Other,Healthcare,Morning (7-9 AM),Shared Cab,28.34,88,3,2875.99,958.66,283,0
+Bangalore,46-60,Female,College,Night (8-11 PM),Car (Petrol),17.01,49,1,2993.2,2993.2,46,0
+Pune,46-60,Other,College,Morning (7-9 AM),E-Auto,12.3,63,1,346.72,346.72,180,1
+Ahmedabad,26-35,Male,College,Evening (5-8 PM),Car (CNG),16.49,82,1,1538.86,1538.86,133,0
+Pune,18-25,Male,Healthcare,Morning (7-9 AM),Metro,7.23,26,3,195.83,65.28,57,1
+Pune,46-60,Other,Work,Evening (5-8 PM),E-Bike,16.68,87,2,311.64,155.82,144,1
+Delhi,46-60,Female,Work,Evening (5-8 PM),E-Auto,19.11,75,2,561.93,280.96,174,1
+Chennai,26-35,Male,Work,Night (8-11 PM),Shared Cab,21.09,85,3,2228.92,742.97,191,0
+Delhi,46-60,Male,Leisure,Morning (7-9 AM),Walking,21.27,60,4,0.0,0.0,91,1
+Kolkata,18-25,Male,College,Night (8-11 PM),Bus,17.81,50,2,919.03,459.51,241,1
+Hyderabad,36-45,Female,Shopping,Morning (7-9 AM),Metro,21.93,71,3,542.46,180.82,129,1
+Mumbai,18-25,Male,Leisure,Evening (5-8 PM),Walking,34.54,102,3,0.0,0.0,97,1
+Delhi,46-60,Female,Healthcare,Night (8-11 PM),E-Auto,30.43,151,4,864.56,216.14,308,1
+Chennai,36-45,Female,College,Evening (5-8 PM),Electric Car,6.9,31,1,256.08,256.08,89,1
+Bangalore,26-35,Male,College,Night (8-11 PM),Bike/Scooter,1.39,4,4,114.5,28.62,15,0
+Ahmedabad,46-60,Female,Shopping,Afternoon (12-2 PM),Shared Cab,21.55,67,4,2122.98,530.75,198,0
+Bangalore,36-45,Female,Leisure,Evening (5-8 PM),Metro,21.56,118,2,547.4,273.7,243,1
+Mumbai,18-25,Male,Leisure,Evening (5-8 PM),Car (Petrol),20.32,59,1,3595.95,3595.95,168,0
+Ahmedabad,18-25,Other,Leisure,Evening (5-8 PM),Cycling,3.66,10,4,0.0,0.0,37,1
+Mumbai,36-45,Female,Shopping,Evening (5-8 PM),Bus,19.19,78,4,865.62,216.41,182,1
+Hyderabad,46-60,Other,College,Morning (7-9 AM),Bike/Scooter,2.2,11,3,190.88,63.63,6,0
+Hyderabad,36-45,Female,College,Evening (5-8 PM),Shared Cab,22.23,62,1,2128.22,2128.22,291,0
+Hyderabad,36-45,Male,Shopping,Afternoon (12-2 PM),E-Auto,1.48,5,2,40.95,20.48,16,1
+Ahmedabad,26-35,Female,Healthcare,Night (8-11 PM),Bike/Scooter,28.18,104,1,2417.63,2417.63,411,0
+Chennai,36-45,Male,Shopping,Morning (7-9 AM),Electric Car,15.97,52,1,656.38,656.38,184,1
+Mumbai,46-60,Female,Shopping,Afternoon (12-2 PM),Bike/Scooter,16.78,70,2,1336.02,668.01,116,0
+Kolkata,18-25,Male,Leisure,Evening (5-8 PM),Car (Petrol),10.82,42,1,1948.77,1948.77,66,0
+Kolkata,36-45,Other,Leisure,Night (8-11 PM),Walking,32.21,118,3,0.0,0.0,400,1
+Ahmedabad,36-45,Other,College,Evening (5-8 PM),Electric Car,26.47,121,1,1108.42,1108.42,120,1
+Mumbai,46-60,Female,College,Evening (5-8 PM),Electric Car,1.29,5,1,47.14,47.14,11,1
+Hyderabad,18-25,Other,Work,Morning (7-9 AM),Auto Rickshaw,2.16,6,2,199.04,99.52,31,0
+Bangalore,26-35,Female,Shopping,Night (8-11 PM),Metro,23.32,105,2,629.63,314.81,318,1
+Delhi,36-45,Female,College,Morning (7-9 AM),Electric Car,16.42,85,1,721.86,721.86,181,1
+Hyderabad,36-45,Male,Healthcare,Morning (7-9 AM),Car (Petrol),14.02,38,1,2303.63,2303.63,202,0
+Ahmedabad,46-60,Male,Leisure,Morning (7-9 AM),Auto Rickshaw,21.75,92,2,1831.61,915.8,196,0
+Ahmedabad,18-25,Female,College,Morning (7-9 AM),Shared Cab,9.81,27,3,889.74,296.58,119,0
+Mumbai,18-25,Other,Healthcare,Night (8-11 PM),Electric Car,14.28,52,1,531.4,531.4,101,1
+Kolkata,46-60,Male,Leisure,Evening (5-8 PM),Metro,29.7,156,2,784.22,392.11,61,1
+Pune,36-45,Other,Shopping,Morning (7-9 AM),Electric Car,11.3,68,1,411.79,411.79,118,1
+Ahmedabad,36-45,Other,Healthcare,Morning (7-9 AM),E-Auto,23.02,61,4,645.93,161.48,244,1
+Pune,18-25,Other,Leisure,Afternoon (12-2 PM),E-Bike,3.89,20,2,79.87,39.94,10,1
+Ahmedabad,18-25,Male,Shopping,Morning (7-9 AM),Metro,3.14,11,4,79.14,19.79,46,1
+Pune,26-35,Other,Leisure,Afternoon (12-2 PM),Shared Cab,2.46,13,4,227.21,56.8,35,0
+Delhi,18-25,Male,College,Morning (7-9 AM),Car (Petrol),26.01,67,1,4411.88,4411.88,359,0
+Bangalore,26-35,Other,Work,Morning (7-9 AM),Electric Car,2.7,14,1,103.84,103.84,21,1
+Delhi,46-60,Female,Work,Afternoon (12-2 PM),E-Bike,21.23,58,2,434.42,217.21,160,1
+Pune,46-60,Male,Shopping,Afternoon (12-2 PM),Auto Rickshaw,26.98,99,1,2473.41,2473.41,150,0
+Ahmedabad,18-25,Female,Work,Morning (7-9 AM),Auto Rickshaw,32.47,93,4,2653.86,663.47,393,0
+Mumbai,46-60,Other,College,Afternoon (12-2 PM),Bike/Scooter,32.49,149,3,2706.67,902.22,241,0
+Bangalore,18-25,Other,College,Night (8-11 PM),Electric Car,10.21,34,1,404.35,404.35,44,1
+Delhi,26-35,Male,Leisure,Morning (7-9 AM),Electric Car,29.1,115,1,1117.72,1117.72,269,1
+Pune,26-35,Male,College,Night (8-11 PM),Cycling,18.26,86,2,0.0,0.0,102,1
+Ahmedabad,46-60,Female,Shopping,Night (8-11 PM),Bike/Scooter,6.43,17,3,557.88,185.96,37,0
+Mumbai,46-60,Other,Work,Morning (7-9 AM),Car (CNG),26.17,82,1,2555.44,2555.44,320,0
+Chennai,18-25,Female,College,Morning (7-9 AM),Shared Cab,16.12,64,3,1637.72,545.91,80,0
+Chennai,46-60,Male,Healthcare,Afternoon (12-2 PM),Shared Cab,15.03,84,1,1412.81,1412.81,122,0
+Chennai,36-45,Male,Shopping,Afternoon (12-2 PM),Walking,16.47,49,2,0.0,0.0,168,1
+Mumbai,26-35,Female,College,Evening (5-8 PM),Shared Cab,20.33,59,4,1943.79,485.95,162,0
+Bangalore,26-35,Male,Healthcare,Night (8-11 PM),Electric Car,33.39,151,1,1443.94,1443.94,307,1
+Chennai,26-35,Male,Shopping,Night (8-11 PM),Walking,17.1,44,4,0.0,0.0,198,1
+Chennai,18-25,Female,Leisure,Morning (7-9 AM),Walking,33.17,187,4,0.0,0.0,489,1
+Kolkata,26-35,Male,Leisure,Morning (7-9 AM),Cycling,14.41,71,1,0.0,0.0,114,1
+Kolkata,36-45,Male,Healthcare,Morning (7-9 AM),Auto Rickshaw,5.51,26,1,475.65,475.65,12,0
+Ahmedabad,18-25,Other,Work,Night (8-11 PM),E-Bike,27.24,107,3,585.57,195.19,276,1
+Pune,18-25,Other,Shopping,Morning (7-9 AM),Cycling,2.11,7,2,0.0,0.0,26,1
+Pune,26-35,Other,Leisure,Morning (7-9 AM),Car (Petrol),4.77,22,1,789.1,789.1,32,0
+Chennai,26-35,Other,College,Evening (5-8 PM),Bike/Scooter,34.36,100,4,2605.11,651.28,398,0
+Pune,46-60,Other,Leisure,Morning (7-9 AM),E-Auto,18.12,49,3,535.22,178.41,118,1
+Ahmedabad,18-25,Male,Healthcare,Morning (7-9 AM),Shared Cab,19.08,108,4,2032.16,508.04,192,0
+Delhi,18-25,Other,College,Night (8-11 PM),Metro,31.53,184,1,754.89,754.89,131,1
+Bangalore,46-60,Female,Work,Evening (5-8 PM),Auto Rickshaw,18.7,66,2,1725.84,862.92,153,0
+Chennai,36-45,Female,Leisure,Evening (5-8 PM),Car (CNG),1.75,9,1,167.01,167.01,15,0
+Pune,26-35,Female,College,Evening (5-8 PM),E-Bike,21.17,115,4,440.07,110.02,168,1
+Chennai,46-60,Male,Leisure,Afternoon (12-2 PM),E-Bike,13.64,74,2,261.24,130.62,90,1
+Hyderabad,18-25,Male,Shopping,Afternoon (12-2 PM),Bike/Scooter,34.09,168,2,2912.29,1456.14,140,0
+Ahmedabad,26-35,Female,Healthcare,Afternoon (12-2 PM),E-Auto,13.57,68,3,383.09,127.7,200,1
+Hyderabad,46-60,Female,College,Morning (7-9 AM),Car (CNG),32.29,137,1,2850.63,2850.63,126,0
+Pune,26-35,Other,Healthcare,Evening (5-8 PM),Electric Car,24.99,88,1,994.38,994.38,357,1
+Delhi,46-60,Other,College,Night (8-11 PM),Shared Cab,17.29,84,1,1569.96,1569.96,104,0
+Pune,36-45,Male,Work,Morning (7-9 AM),Car (CNG),12.1,39,1,1112.56,1112.56,107,0
+Ahmedabad,36-45,Other,Leisure,Morning (7-9 AM),Electric Car,23.83,102,1,874.54,874.54,108,1
+Pune,36-45,Female,Shopping,Night (8-11 PM),Metro,6.03,23,3,161.42,53.81,13,1
+Delhi,46-60,Other,Healthcare,Afternoon (12-2 PM),Auto Rickshaw,25.75,154,4,2291.65,572.91,148,0
+Delhi,46-60,Male,Work,Night (8-11 PM),Bike/Scooter,8.06,45,3,641.53,213.84,23,0
+Hyderabad,46-60,Female,Leisure,Night (8-11 PM),Metro,6.95,31,2,172.43,86.22,32,1
+Mumbai,18-25,Male,Shopping,Evening (5-8 PM),E-Auto,29.38,131,4,846.83,211.71,145,1
+Ahmedabad,26-35,Male,Work,Evening (5-8 PM),Car (CNG),23.23,92,1,2254.9,2254.9,195,0
+Ahmedabad,36-45,Other,Healthcare,Morning (7-9 AM),Car (CNG),21.36,89,1,1869.25,1869.25,164,0
+Pune,46-60,Other,College,Evening (5-8 PM),Cycling,25.92,88,1,0.0,0.0,101,1
+Bangalore,36-45,Female,Leisure,Morning (7-9 AM),Car (Petrol),10.27,58,1,1717.8,1717.8,68,0
+Chennai,36-45,Other,Shopping,Evening (5-8 PM),Electric Car,7.23,37,1,265.75,265.75,66,1
+Pune,36-45,Female,Healthcare,Night (8-11 PM),Car (CNG),19.17,58,1,1674.1,1674.1,72,0
+Pune,18-25,Female,Healthcare,Morning (7-9 AM),Bike/Scooter,4.48,15,2,333.64,166.82,55,0
+Delhi,46-60,Other,Leisure,Evening (5-8 PM),Bike/Scooter,32.4,116,3,2581.38,860.46,123,0
+Bangalore,26-35,Other,College,Evening (5-8 PM),Shared Cab,11.36,33,2,1191.54,595.77,149,0
+Bangalore,46-60,Female,Work,Afternoon (12-2 PM),Auto Rickshaw,5.43,27,1,447.51,447.51,16,0
+Delhi,36-45,Male,Work,Evening (5-8 PM),Car (Petrol),27.96,76,1,4766.01,4766.01,99,0
+Mumbai,26-35,Other,Shopping,Morning (7-9 AM),Car (CNG),27.6,89,1,2692.7,2692.7,379,0
+Delhi,26-35,Other,Leisure,Morning (7-9 AM),Bike/Scooter,29.76,173,3,2591.19,863.73,196,0
+Delhi,18-25,Other,Work,Afternoon (12-2 PM),Walking,26.95,135,3,0.0,0.0,114,1
+Ahmedabad,36-45,Female,Healthcare,Afternoon (12-2 PM),Bus,24.74,120,1,1159.1,1159.1,108,1
+Chennai,46-60,Female,Shopping,Morning (7-9 AM),Metro,4.84,14,1,132.73,132.73,42,1
+Delhi,46-60,Male,Leisure,Night (8-11 PM),Bus,17.79,73,3,869.0,289.67,194,1
+Hyderabad,36-45,Male,Work,Night (8-11 PM),Metro,7.42,40,4,169.53,42.38,105,1
+Delhi,18-25,Other,College,Morning (7-9 AM),Metro,15.89,44,2,409.85,204.93,113,1
+Pune,46-60,Other,Healthcare,Evening (5-8 PM),Auto Rickshaw,12.51,75,1,1147.28,1147.28,63,0
+Hyderabad,46-60,Other,Shopping,Afternoon (12-2 PM),Electric Car,33.07,160,1,1284.73,1284.73,475,1
+Ahmedabad,18-25,Male,Work,Morning (7-9 AM),Car (CNG),5.15,17,1,462.51,462.51,73,0
+Ahmedabad,36-45,Other,Leisure,Morning (7-9 AM),Electric Car,1.91,9,1,71.5,71.5,12,1
+Delhi,46-60,Female,Leisure,Evening (5-8 PM),Electric Car,26.55,140,1,1118.83,1118.83,123,1
+Pune,18-25,Female,Healthcare,Evening (5-8 PM),Cycling,19.59,51,4,0.0,0.0,263,1
+Kolkata,26-35,Female,Healthcare,Afternoon (12-2 PM),E-Bike,16.63,74,3,301.53,100.51,225,1
+Hyderabad,46-60,Female,Leisure,Afternoon (12-2 PM),Shared Cab,14.23,64,4,1498.14,374.54,151,0
+Mumbai,36-45,Female,Work,Morning (7-9 AM),Metro,9.96,38,3,253.53,84.51,119,1
+Mumbai,36-45,Female,Work,Night (8-11 PM),Bike/Scooter,29.46,150,1,2285.57,2285.57,352,0
+Pune,18-25,Other,Work,Evening (5-8 PM),Bus,15.01,50,2,683.92,341.96,156,1
+Delhi,46-60,Female,Work,Night (8-11 PM),Bus,6.77,18,4,341.1,85.28,64,1
+Mumbai,26-35,Female,Healthcare,Evening (5-8 PM),Bus,13.84,62,4,676.82,169.21,46,1
+Bangalore,26-35,Female,Shopping,Morning (7-9 AM),Walking,11.18,36,1,0.0,0.0,145,1
+Hyderabad,18-25,Other,Shopping,Evening (5-8 PM),Walking,14.67,75,1,0.0,0.0,166,1
+Delhi,36-45,Other,Shopping,Night (8-11 PM),Walking,28.24,91,1,0.0,0.0,296,1
+Pune,26-35,Other,Healthcare,Afternoon (12-2 PM),Auto Rickshaw,15.09,65,2,1290.54,645.27,203,0
+Ahmedabad,18-25,Other,College,Evening (5-8 PM),E-Auto,32.86,153,4,992.25,248.06,465,1
+Ahmedabad,18-25,Other,College,Night (8-11 PM),Bike/Scooter,9.17,47,4,769.76,192.44,67,0
+Hyderabad,26-35,Male,Work,Afternoon (12-2 PM),E-Auto,22.97,106,4,655.53,163.88,117,1
+Hyderabad,36-45,Male,Work,Evening (5-8 PM),E-Bike,17.5,70,1,384.39,384.39,81,1
+Hyderabad,18-25,Male,Work,Evening (5-8 PM),Electric Car,19.72,52,1,811.56,811.56,225,1
+Hyderabad,18-25,Female,College,Afternoon (12-2 PM),Car (CNG),31.62,119,1,2792.87,2792.87,333,0
+Delhi,18-25,Male,Leisure,Morning (7-9 AM),Walking,25.97,112,3,0.0,0.0,220,1
+Pune,26-35,Male,Work,Afternoon (12-2 PM),Bus,29.3,156,2,1534.51,767.25,415,1
+Chennai,18-25,Female,Leisure,Night (8-11 PM),E-Auto,15.94,73,4,454.7,113.67,142,1
+Ahmedabad,46-60,Other,Shopping,Evening (5-8 PM),Electric Car,9.38,49,1,358.52,358.52,36,1
+Mumbai,18-25,Other,College,Evening (5-8 PM),Electric Car,33.87,184,1,1383.47,1383.47,359,1
+Kolkata,26-35,Female,Healthcare,Morning (7-9 AM),E-Auto,22.72,129,1,708.95,708.95,203,1
+Kolkata,26-35,Female,Shopping,Night (8-11 PM),E-Auto,11.23,58,3,366.3,122.1,53,1
+Mumbai,36-45,Other,Healthcare,Morning (7-9 AM),E-Auto,30.46,176,4,972.87,243.22,353,1
+Bangalore,18-25,Male,College,Night (8-11 PM),Shared Cab,9.87,39,3,901.4,300.47,78,0
+Bangalore,26-35,Male,Leisure,Afternoon (12-2 PM),Car (Petrol),14.62,53,1,2549.17,2549.17,45,0
+Kolkata,36-45,Female,College,Morning (7-9 AM),Bus,16.35,49,2,878.57,439.29,179,1
+Kolkata,18-25,Other,Leisure,Afternoon (12-2 PM),Bus,7.18,42,2,386.02,193.01,16,1
+Delhi,36-45,Male,Work,Evening (5-8 PM),E-Bike,7.74,24,4,161.03,40.26,78,1
+Bangalore,46-60,Male,College,Afternoon (12-2 PM),Walking,4.99,20,4,0.0,0.0,64,1
+Chennai,36-45,Other,College,Night (8-11 PM),E-Auto,10.79,32,2,323.32,161.66,106,1
+Bangalore,26-35,Female,Leisure,Night (8-11 PM),Metro,27.94,165,2,632.67,316.33,280,1
+Delhi,26-35,Other,Healthcare,Night (8-11 PM),Car (Petrol),16.94,100,1,3093.74,3093.74,121,0
+Hyderabad,36-45,Other,Leisure,Morning (7-9 AM),Car (CNG),4.24,16,1,347.92,347.92,21,0
+Mumbai,18-25,Other,College,Evening (5-8 PM),E-Auto,18.15,107,3,531.53,177.18,68,1
+Bangalore,46-60,Male,Shopping,Morning (7-9 AM),Cycling,17.76,73,1,0.0,0.0,109,1
+Pune,36-45,Female,Shopping,Evening (5-8 PM),Car (Petrol),34.27,202,1,5824.98,5824.98,194,0
+Hyderabad,26-35,Other,Healthcare,Morning (7-9 AM),Cycling,11.64,42,4,0.0,0.0,139,1
+Chennai,46-60,Male,Healthcare,Morning (7-9 AM),Bike/Scooter,2.86,12,2,214.3,107.15,32,0
+Ahmedabad,26-35,Male,Shopping,Morning (7-9 AM),Bus,34.62,142,1,1752.07,1752.07,450,1
+Chennai,26-35,Other,Work,Afternoon (12-2 PM),E-Auto,7.14,31,3,199.99,66.66,67,1
+Kolkata,36-45,Other,Work,Night (8-11 PM),Car (CNG),9.37,27,1,842.98,842.98,59,0
+Pune,46-60,Female,Shopping,Morning (7-9 AM),Walking,32.59,118,1,0.0,0.0,100,1
+Pune,26-35,Male,Work,Evening (5-8 PM),Car (Petrol),23.31,85,1,4320.05,4320.05,268,0
+Pune,36-45,Male,College,Night (8-11 PM),Car (Petrol),26.29,121,1,4511.45,4511.45,84,0
+Delhi,26-35,Male,Shopping,Night (8-11 PM),Car (Petrol),29.98,157,1,4753.03,4753.03,171,0
+Kolkata,18-25,Female,Leisure,Afternoon (12-2 PM),Shared Cab,28.42,139,2,2734.06,1367.03,189,0
+Ahmedabad,46-60,Female,Leisure,Afternoon (12-2 PM),E-Bike,31.1,139,4,619.07,154.77,99,1
+Kolkata,26-35,Other,College,Night (8-11 PM),Electric Car,15.48,57,1,562.29,562.29,124,1
+Delhi,26-35,Other,Shopping,Afternoon (12-2 PM),E-Auto,16.92,90,3,464.88,154.96,67,1
+Kolkata,46-60,Male,Healthcare,Evening (5-8 PM),E-Auto,20.33,116,1,616.12,616.12,176,1
+Pune,26-35,Female,Work,Morning (7-9 AM),E-Auto,20.91,53,4,661.0,165.25,91,1
+Kolkata,36-45,Female,College,Afternoon (12-2 PM),Shared Cab,11.12,46,4,1131.4,282.85,112,0
+Bangalore,18-25,Male,Healthcare,Morning (7-9 AM),Car (CNG),26.4,147,1,2425.45,2425.45,89,0
+Mumbai,36-45,Other,Healthcare,Evening (5-8 PM),Bike/Scooter,23.3,91,4,1849.15,462.29,138,0
+Delhi,26-35,Female,College,Afternoon (12-2 PM),Bike/Scooter,5.59,30,2,419.55,209.78,74,0
+Kolkata,26-35,Female,Healthcare,Morning (7-9 AM),Electric Car,30.18,85,1,1216.52,1216.52,362,1
+Delhi,46-60,Other,College,Afternoon (12-2 PM),Bike/Scooter,31.68,129,4,2655.43,663.86,258,0
+Hyderabad,46-60,Female,Healthcare,Evening (5-8 PM),Walking,29.2,107,1,0.0,0.0,298,1
+Mumbai,18-25,Other,Work,Night (8-11 PM),E-Bike,14.59,73,4,292.58,73.14,73,1
+Pune,36-45,Female,Healthcare,Morning (7-9 AM),Cycling,3.16,13,4,0.0,0.0,11,1
+Bangalore,36-45,Other,Healthcare,Afternoon (12-2 PM),E-Auto,25.69,104,2,765.96,382.98,248,1
+Hyderabad,26-35,Other,College,Evening (5-8 PM),Shared Cab,25.19,136,3,2750.65,916.88,311,0
+Delhi,46-60,Female,Shopping,Afternoon (12-2 PM),Electric Car,17.42,53,1,651.27,651.27,146,1
+Chennai,26-35,Other,Work,Morning (7-9 AM),Cycling,2.6,15,3,0.0,0.0,28,1
+Pune,36-45,Female,Work,Evening (5-8 PM),Metro,4.87,22,4,115.09,28.77,26,1
+Bangalore,46-60,Female,Work,Morning (7-9 AM),Shared Cab,30.71,88,1,3135.05,3135.05,431,0
+Delhi,26-35,Other,Shopping,Night (8-11 PM),Cycling,2.43,11,2,0.0,0.0,34,1
+Ahmedabad,26-35,Female,Healthcare,Morning (7-9 AM),Shared Cab,30.6,115,2,2848.43,1424.21,110,0
+Chennai,46-60,Female,College,Afternoon (12-2 PM),E-Bike,12.6,35,3,252.25,84.08,142,1
+Kolkata,36-45,Male,Healthcare,Afternoon (12-2 PM),Auto Rickshaw,5.69,33,4,504.81,126.2,82,0
+Mumbai,26-35,Female,Work,Night (8-11 PM),Shared Cab,28.41,79,3,3093.08,1031.03,205,0
+Mumbai,36-45,Female,Healthcare,Evening (5-8 PM),Electric Car,32.37,146,1,1204.41,1204.41,476,1
+Pune,46-60,Other,College,Night (8-11 PM),Bus,1.27,6,2,60.7,30.35,14,1
+Pune,36-45,Female,College,Evening (5-8 PM),Electric Car,14.75,52,1,554.28,554.28,37,1
+Chennai,18-25,Male,Leisure,Evening (5-8 PM),Car (CNG),18.4,68,1,1593.82,1593.82,189,0
+Chennai,36-45,Other,Leisure,Evening (5-8 PM),E-Auto,25.7,74,1,846.09,846.09,333,1
+Delhi,18-25,Female,Shopping,Afternoon (12-2 PM),Car (Petrol),26.72,109,1,4943.35,4943.35,252,0
+Chennai,26-35,Male,Shopping,Afternoon (12-2 PM),Bus,11.17,60,2,577.15,288.57,126,1
+Pune,46-60,Male,Healthcare,Afternoon (12-2 PM),E-Bike,4.33,23,1,90.27,90.27,14,1
+Ahmedabad,46-60,Female,Leisure,Night (8-11 PM),Car (CNG),13.56,62,1,1226.81,1226.81,119,0
+Kolkata,26-35,Other,College,Night (8-11 PM),E-Bike,24.43,124,4,532.36,133.09,310,1
+Ahmedabad,18-25,Other,College,Evening (5-8 PM),Bike/Scooter,33.91,148,2,2719.95,1359.97,269,0
+Delhi,26-35,Male,Shopping,Evening (5-8 PM),Walking,29.98,114,3,0.0,0.0,76,1
+Pune,36-45,Female,College,Afternoon (12-2 PM),E-Auto,11.0,33,4,298.85,74.71,29,1
+Ahmedabad,36-45,Other,Healthcare,Evening (5-8 PM),Car (Petrol),5.16,29,1,850.65,850.65,38,0
+Kolkata,46-60,Female,Healthcare,Afternoon (12-2 PM),E-Bike,29.37,87,2,626.6,313.3,251,1
+Pune,46-60,Female,Leisure,Morning (7-9 AM),Car (CNG),28.19,111,1,2620.57,2620.57,142,0
+Ahmedabad,36-45,Other,Work,Morning (7-9 AM),Shared Cab,10.43,32,1,957.17,957.17,98,0
+Chennai,18-25,Male,Leisure,Afternoon (12-2 PM),Walking,19.42,114,2,0.0,0.0,228,1
+Mumbai,36-45,Female,Leisure,Morning (7-9 AM),E-Auto,27.75,138,4,790.09,197.52,86,1
+Ahmedabad,46-60,Female,Work,Morning (7-9 AM),Car (Petrol),12.56,32,1,1998.76,1998.76,111,0
+Delhi,46-60,Other,College,Morning (7-9 AM),Cycling,6.72,23,1,0.0,0.0,27,1
+Pune,36-45,Female,Healthcare,Morning (7-9 AM),Bike/Scooter,1.92,7,3,140.04,46.68,7,0
+Mumbai,36-45,Male,Shopping,Night (8-11 PM),Auto Rickshaw,9.15,30,4,839.48,209.87,131,0
+Kolkata,36-45,Other,Leisure,Morning (7-9 AM),Car (CNG),17.46,58,1,1542.33,1542.33,236,0
+Chennai,26-35,Male,Shopping,Afternoon (12-2 PM),Cycling,23.15,104,4,0.0,0.0,72,1
+Chennai,46-60,Other,Shopping,Afternoon (12-2 PM),Cycling,33.39,148,1,0.0,0.0,67,1
+Mumbai,46-60,Female,College,Evening (5-8 PM),Car (Petrol),32.74,150,1,5545.97,5545.97,423,0
+Mumbai,26-35,Other,Leisure,Evening (5-8 PM),Bike/Scooter,26.13,93,4,2116.77,529.19,290,0
+Kolkata,46-60,Female,College,Evening (5-8 PM),Auto Rickshaw,21.76,79,3,2137.56,712.52,223,0
+Pune,18-25,Other,Healthcare,Morning (7-9 AM),Auto Rickshaw,16.63,42,2,1526.49,763.25,173,0
+Mumbai,46-60,Other,Work,Morning (7-9 AM),Electric Car,6.9,34,1,279.08,279.08,58,1
+Mumbai,36-45,Female,College,Morning (7-9 AM),Electric Car,16.14,95,1,596.98,596.98,111,1
+Delhi,36-45,Male,Work,Evening (5-8 PM),E-Bike,13.6,34,1,255.3,255.3,161,1
+Chennai,26-35,Male,College,Night (8-11 PM),Auto Rickshaw,34.32,90,4,3377.48,844.37,472,0
+Delhi,26-35,Other,Work,Afternoon (12-2 PM),E-Auto,20.35,90,2,609.77,304.88,58,1
+Hyderabad,18-25,Other,Leisure,Evening (5-8 PM),Walking,30.09,152,3,0.0,0.0,135,1
+Ahmedabad,36-45,Female,Healthcare,Evening (5-8 PM),Car (Petrol),32.89,191,1,5748.94,5748.94,88,0
+Delhi,26-35,Male,Shopping,Night (8-11 PM),Electric Car,18.62,80,1,744.14,744.14,48,1
+Ahmedabad,26-35,Other,Healthcare,Morning (7-9 AM),Bus,1.18,3,1,55.4,55.4,18,1
+Chennai,46-60,Male,Leisure,Evening (5-8 PM),Auto Rickshaw,6.59,31,1,570.66,570.66,16,0
+Hyderabad,26-35,Male,Leisure,Night (8-11 PM),Auto Rickshaw,4.67,17,1,398.31,398.31,59,0
+Delhi,46-60,Female,Work,Afternoon (12-2 PM),Electric Car,16.18,96,1,598.64,598.64,225,1
+Mumbai,18-25,Female,Healthcare,Night (8-11 PM),E-Bike,2.86,11,1,58.47,58.47,31,1
+Delhi,46-60,Female,Leisure,Morning (7-9 AM),Walking,26.57,122,1,0.0,0.0,210,1
+Pune,26-35,Male,Work,Morning (7-9 AM),Electric Car,32.88,134,1,1389.62,1389.62,206,1
+Delhi,46-60,Other,Leisure,Night (8-11 PM),Walking,27.84,125,3,0.0,0.0,184,1
+Bangalore,36-45,Female,Leisure,Afternoon (12-2 PM),Auto Rickshaw,5.68,17,4,464.59,116.15,49,0
+Bangalore,26-35,Male,College,Morning (7-9 AM),E-Bike,11.49,44,1,222.58,222.58,100,1
+Kolkata,46-60,Other,Healthcare,Evening (5-8 PM),Bus,7.64,43,1,359.11,359.11,49,1
+Pune,18-25,Other,College,Afternoon (12-2 PM),Walking,11.19,32,1,0.0,0.0,95,1
+Ahmedabad,46-60,Male,Healthcare,Afternoon (12-2 PM),Walking,8.25,43,3,0.0,0.0,103,1
+Mumbai,26-35,Other,Leisure,Evening (5-8 PM),Bus,1.34,6,2,65.1,32.55,8,1
+Mumbai,26-35,Female,Leisure,Afternoon (12-2 PM),Car (Petrol),7.77,25,1,1263.86,1263.86,42,0
+Bangalore,26-35,Female,Work,Evening (5-8 PM),Auto Rickshaw,1.73,10,1,166.38,166.38,22,0
+Chennai,46-60,Other,Work,Morning (7-9 AM),E-Auto,16.51,63,2,482.39,241.19,235,1
+Bangalore,46-60,Other,College,Morning (7-9 AM),Bike/Scooter,28.03,107,3,2104.13,701.38,172,0
+Chennai,46-60,Male,Work,Night (8-11 PM),Cycling,11.0,37,3,0.0,0.0,147,1
+Delhi,46-60,Male,Shopping,Evening (5-8 PM),Bike/Scooter,18.29,87,3,1536.74,512.25,155,0
+Ahmedabad,26-35,Female,College,Night (8-11 PM),Shared Cab,33.5,152,1,3332.42,3332.42,157,0
+Chennai,18-25,Male,Work,Evening (5-8 PM),E-Auto,15.45,47,3,452.11,150.7,82,1
+Ahmedabad,46-60,Female,Healthcare,Evening (5-8 PM),Cycling,12.95,53,3,0.0,0.0,98,1
+Ahmedabad,36-45,Male,Shopping,Morning (7-9 AM),Bus,10.28,42,3,465.14,155.05,107,1
+Hyderabad,36-45,Female,Shopping,Evening (5-8 PM),Auto Rickshaw,4.35,11,2,357.94,178.97,28,0
+Chennai,36-45,Female,Shopping,Night (8-11 PM),Shared Cab,21.54,118,3,1997.99,666.0,45,0
+Kolkata,26-35,Male,College,Night (8-11 PM),Walking,26.77,128,2,0.0,0.0,355,1
+Chennai,18-25,Female,College,Night (8-11 PM),Cycling,20.96,87,4,0.0,0.0,135,1
+Kolkata,26-35,Female,Work,Night (8-11 PM),Auto Rickshaw,15.92,41,2,1533.94,766.97,151,0
+Pune,18-25,Other,Work,Afternoon (12-2 PM),Bus,8.67,45,3,427.06,142.35,54,1
+Bangalore,26-35,Female,Work,Night (8-11 PM),Bus,20.32,116,4,1076.79,269.2,300,1
+Chennai,18-25,Other,Leisure,Afternoon (12-2 PM),E-Bike,4.69,19,3,95.1,31.7,15,1
+Mumbai,26-35,Female,Leisure,Morning (7-9 AM),Shared Cab,21.51,69,4,1947.45,486.86,122,0
+Ahmedabad,46-60,Male,Work,Afternoon (12-2 PM),Car (Petrol),13.53,49,1,2075.17,2075.17,187,0
+Kolkata,26-35,Female,Healthcare,Night (8-11 PM),E-Bike,26.27,149,2,513.74,256.87,97,1
+Bangalore,18-25,Male,Healthcare,Morning (7-9 AM),Walking,20.55,66,4,0.0,0.0,115,1
+Kolkata,18-25,Other,Work,Evening (5-8 PM),Walking,28.46,162,4,0.0,0.0,227,1
+Ahmedabad,26-35,Other,Healthcare,Night (8-11 PM),Bus,24.81,88,2,1293.01,646.5,183,1
+Kolkata,26-35,Male,Shopping,Evening (5-8 PM),Electric Car,7.24,28,1,293.57,293.57,103,1
+Delhi,18-25,Female,Work,Morning (7-9 AM),Shared Cab,25.7,146,4,2776.75,694.19,383,0
+Pune,46-60,Female,Shopping,Night (8-11 PM),Metro,16.33,70,4,388.06,97.02,38,1
+Chennai,46-60,Female,Healthcare,Morning (7-9 AM),Metro,2.28,11,2,54.16,27.08,14,1
+Delhi,26-35,Male,Work,Morning (7-9 AM),Cycling,23.34,94,4,0.0,0.0,296,1
+Bangalore,26-35,Female,Shopping,Afternoon (12-2 PM),E-Auto,5.22,16,1,164.16,164.16,56,1
+Chennai,18-25,Female,Shopping,Night (8-11 PM),Shared Cab,2.17,7,1,224.6,224.6,28,0
+Mumbai,26-35,Male,Work,Morning (7-9 AM),Walking,1.16,6,2,0.0,0.0,8,1
+Kolkata,26-35,Male,College,Afternoon (12-2 PM),Car (Petrol),34.64,110,1,5696.96,5696.96,371,0
+Mumbai,46-60,Female,Work,Afternoon (12-2 PM),Metro,18.43,67,2,489.83,244.91,187,1
+Chennai,46-60,Male,Healthcare,Afternoon (12-2 PM),Car (CNG),13.12,51,1,1103.72,1103.72,80,0
+Delhi,26-35,Female,Shopping,Night (8-11 PM),Electric Car,28.71,109,1,1182.84,1182.84,83,1
+Delhi,18-25,Other,Shopping,Night (8-11 PM),Shared Cab,19.23,105,2,2111.66,1055.83,101,0
+Bangalore,18-25,Other,Leisure,Night (8-11 PM),Bus,6.96,34,4,366.22,91.56,20,1
+Kolkata,18-25,Female,College,Night (8-11 PM),Cycling,22.78,104,1,0.0,0.0,114,1
+Chennai,26-35,Other,Work,Afternoon (12-2 PM),Walking,3.7,16,2,0.0,0.0,15,1
+Ahmedabad,46-60,Other,Shopping,Morning (7-9 AM),Shared Cab,30.83,111,1,2857.49,2857.49,270,0
+Chennai,26-35,Other,Healthcare,Evening (5-8 PM),Shared Cab,12.26,54,2,1162.8,581.4,152,0
+Bangalore,26-35,Male,College,Morning (7-9 AM),E-Bike,22.41,95,2,409.17,204.59,60,1
+Bangalore,46-60,Female,College,Afternoon (12-2 PM),Walking,19.66,63,1,0.0,0.0,148,1
+Chennai,26-35,Female,Healthcare,Morning (7-9 AM),Metro,7.0,24,4,166.21,41.55,102,1
+Pune,46-60,Male,Healthcare,Night (8-11 PM),Metro,13.84,55,4,343.97,85.99,164,1
+Delhi,36-45,Female,Shopping,Night (8-11 PM),E-Auto,21.24,107,3,592.95,197.65,148,1
+Ahmedabad,18-25,Male,Leisure,Evening (5-8 PM),Car (CNG),12.33,39,1,1157.39,1157.39,172,0
+Ahmedabad,36-45,Other,Leisure,Morning (7-9 AM),Metro,32.47,191,3,883.23,294.41,227,1
+Kolkata,46-60,Female,Shopping,Night (8-11 PM),Car (Petrol),34.74,200,1,5462.25,5462.25,143,0
+Pune,18-25,Female,Work,Afternoon (12-2 PM),Shared Cab,2.96,12,2,289.21,144.6,15,0
+Hyderabad,18-25,Other,Healthcare,Night (8-11 PM),Walking,16.49,56,2,0.0,0.0,36,1
+Delhi,36-45,Other,Leisure,Night (8-11 PM),Cycling,31.94,98,4,0.0,0.0,169,1
+Hyderabad,36-45,Male,Shopping,Afternoon (12-2 PM),Shared Cab,14.99,76,1,1611.84,1611.84,51,0
+Kolkata,46-60,Other,Healthcare,Evening (5-8 PM),Shared Cab,11.48,62,1,1259.82,1259.82,37,0
+Kolkata,18-25,Female,Leisure,Afternoon (12-2 PM),Bike/Scooter,7.0,21,4,524.88,131.22,31,0
+Bangalore,46-60,Female,Leisure,Morning (7-9 AM),Auto Rickshaw,3.01,16,3,253.71,84.57,44,0
+Bangalore,26-35,Female,Healthcare,Morning (7-9 AM),Car (CNG),10.97,38,1,963.16,963.16,71,0
+Mumbai,18-25,Male,College,Morning (7-9 AM),Car (Petrol),10.05,49,1,1864.05,1864.05,123,0
+Kolkata,36-45,Other,Healthcare,Evening (5-8 PM),Walking,18.68,64,4,0.0,0.0,152,1
+Pune,46-60,Female,Leisure,Morning (7-9 AM),Electric Car,31.27,168,1,1375.74,1375.74,445,1
+Pune,26-35,Male,Leisure,Morning (7-9 AM),Bus,28.41,158,4,1279.33,319.83,325,1
+Hyderabad,26-35,Male,Shopping,Morning (7-9 AM),Shared Cab,26.55,108,4,2521.47,630.37,231,0
+Pune,46-60,Female,Leisure,Morning (7-9 AM),Car (Petrol),33.97,166,1,6047.26,6047.26,171,0
+Pune,36-45,Other,College,Afternoon (12-2 PM),Metro,32.93,137,1,895.94,895.94,380,1
+Mumbai,46-60,Male,Healthcare,Afternoon (12-2 PM),Bike/Scooter,17.93,97,4,1315.94,328.99,75,0
+Chennai,18-25,Male,Shopping,Night (8-11 PM),Auto Rickshaw,6.79,34,1,665.39,665.39,52,0
+Hyderabad,46-60,Male,Shopping,Afternoon (12-2 PM),Auto Rickshaw,25.45,148,1,2366.51,2366.51,271,0
+Delhi,46-60,Male,College,Evening (5-8 PM),Electric Car,12.67,65,1,548.37,548.37,145,1
+Delhi,18-25,Other,Shopping,Afternoon (12-2 PM),E-Auto,3.98,20,2,109.59,54.8,46,1
+Pune,46-60,Female,Shopping,Afternoon (12-2 PM),Metro,20.62,56,2,464.12,232.06,268,1
+Chennai,36-45,Male,Healthcare,Night (8-11 PM),Car (CNG),14.44,59,1,1309.55,1309.55,56,0
+Bangalore,36-45,Other,Work,Evening (5-8 PM),Walking,10.64,58,1,0.0,0.0,104,1
+Ahmedabad,36-45,Male,College,Afternoon (12-2 PM),Electric Car,29.18,145,1,1166.04,1166.04,201,1
+Mumbai,46-60,Female,Healthcare,Night (8-11 PM),Bike/Scooter,30.13,107,2,2520.02,1260.01,448,0
+Pune,46-60,Male,College,Evening (5-8 PM),Metro,14.3,50,2,359.49,179.75,159,1
+Mumbai,36-45,Male,College,Afternoon (12-2 PM),Shared Cab,11.34,51,4,1169.07,292.27,125,0
+Chennai,26-35,Female,Healthcare,Afternoon (12-2 PM),Shared Cab,23.14,127,1,2250.24,2250.24,250,0
+Mumbai,36-45,Other,Healthcare,Afternoon (12-2 PM),Car (CNG),13.09,76,1,1171.94,1171.94,46,0
+Kolkata,46-60,Other,Work,Night (8-11 PM),Auto Rickshaw,2.16,9,2,184.32,92.16,23,0
+Kolkata,46-60,Other,Leisure,Afternoon (12-2 PM),E-Auto,22.5,57,1,667.59,667.59,69,1
+Mumbai,26-35,Female,Healthcare,Night (8-11 PM),Walking,20.48,71,1,0.0,0.0,252,1
+Hyderabad,18-25,Female,Leisure,Night (8-11 PM),Walking,5.26,26,2,0.0,0.0,38,1
+Delhi,26-35,Other,Work,Afternoon (12-2 PM),Cycling,29.46,158,1,0.0,0.0,347,1
+Bangalore,26-35,Other,College,Morning (7-9 AM),Car (Petrol),19.86,58,1,3579.12,3579.12,73,0
+Hyderabad,26-35,Female,Work,Afternoon (12-2 PM),Car (Petrol),3.88,14,1,610.09,610.09,56,0
+Hyderabad,46-60,Male,Leisure,Night (8-11 PM),Car (Petrol),33.17,174,1,5660.83,5660.83,351,0
+Pune,18-25,Male,Work,Afternoon (12-2 PM),Cycling,31.97,148,2,0.0,0.0,350,1
+Bangalore,36-45,Male,Leisure,Night (8-11 PM),E-Auto,30.11,89,2,851.85,425.93,292,1
+Delhi,36-45,Other,Healthcare,Afternoon (12-2 PM),Cycling,9.67,55,4,0.0,0.0,77,1
+Chennai,36-45,Other,Leisure,Afternoon (12-2 PM),Car (CNG),22.41,106,1,1923.88,1923.88,233,0
+Kolkata,18-25,Other,Work,Night (8-11 PM),Bike/Scooter,11.76,45,2,994.95,497.48,35,0
+Delhi,26-35,Female,Work,Morning (7-9 AM),Bus,22.77,84,3,1107.26,369.09,89,1
+Kolkata,36-45,Other,Healthcare,Morning (7-9 AM),Auto Rickshaw,13.87,80,2,1149.68,574.84,123,0
+Pune,26-35,Female,Healthcare,Afternoon (12-2 PM),Shared Cab,20.45,71,1,1955.84,1955.84,279,0
+Pune,26-35,Female,Work,Afternoon (12-2 PM),Shared Cab,24.05,107,4,2543.89,635.97,197,0
+Bangalore,26-35,Other,Leisure,Night (8-11 PM),Bike/Scooter,13.88,37,3,1162.68,387.56,155,0
+Ahmedabad,46-60,Other,College,Evening (5-8 PM),Bike/Scooter,15.92,66,3,1236.41,412.14,89,0
+Delhi,26-35,Male,College,Morning (7-9 AM),E-Auto,14.82,42,1,427.95,427.95,44,1
+Delhi,46-60,Other,Leisure,Afternoon (12-2 PM),Shared Cab,10.72,57,1,1164.1,1164.1,156,0
+Ahmedabad,26-35,Other,Work,Night (8-11 PM),E-Bike,18.51,104,1,407.07,407.07,135,1
+Pune,26-35,Other,Leisure,Afternoon (12-2 PM),Auto Rickshaw,34.8,199,1,3232.96,3232.96,344,0
+Bangalore,46-60,Female,College,Evening (5-8 PM),Car (CNG),13.48,50,1,1124.23,1124.23,36,0
+Delhi,46-60,Female,Shopping,Afternoon (12-2 PM),Bus,32.08,141,1,1523.72,1523.72,185,1
+Mumbai,46-60,Male,Shopping,Morning (7-9 AM),Shared Cab,22.46,129,1,2198.21,2198.21,318,0
+Ahmedabad,18-25,Male,Healthcare,Night (8-11 PM),Bus,11.14,41,2,513.24,256.62,81,1
+Chennai,18-25,Male,Shopping,Afternoon (12-2 PM),Car (CNG),18.99,75,1,1845.32,1845.32,263,0
+Ahmedabad,46-60,Other,Healthcare,Afternoon (12-2 PM),Metro,13.73,77,3,333.95,111.32,47,1
+Bangalore,36-45,Male,College,Night (8-11 PM),Bus,26.4,148,2,1189.53,594.76,91,1
+Kolkata,36-45,Male,Healthcare,Night (8-11 PM),Shared Cab,12.26,59,4,1111.15,277.79,177,0
+Ahmedabad,46-60,Male,Work,Morning (7-9 AM),Electric Car,25.29,131,1,976.17,976.17,340,1
+Mumbai,36-45,Female,Leisure,Morning (7-9 AM),Bike/Scooter,6.29,33,2,503.2,251.6,17,0
+Kolkata,26-35,Male,Shopping,Morning (7-9 AM),E-Bike,10.84,56,2,216.19,108.09,109,1
+Hyderabad,26-35,Male,Leisure,Afternoon (12-2 PM),Shared Cab,9.41,30,1,1001.34,1001.34,105,0
+Chennai,46-60,Male,Leisure,Afternoon (12-2 PM),Car (CNG),5.5,33,1,449.3,449.3,77,0
+Delhi,26-35,Female,Healthcare,Night (8-11 PM),Car (Petrol),13.93,69,1,2379.93,2379.93,205,0
+Mumbai,36-45,Other,Healthcare,Afternoon (12-2 PM),Cycling,15.52,45,3,0.0,0.0,88,1
+Pune,36-45,Female,Shopping,Morning (7-9 AM),Car (Petrol),7.18,35,1,1098.67,1098.67,44,0
+Kolkata,18-25,Other,Leisure,Afternoon (12-2 PM),Bike/Scooter,9.58,35,1,765.06,765.06,31,0
+Pune,36-45,Male,Leisure,Night (8-11 PM),Bus,26.2,137,3,1273.68,424.56,134,1
+Delhi,26-35,Male,Healthcare,Morning (7-9 AM),Car (CNG),5.44,16,1,513.35,513.35,52,0
+Delhi,26-35,Male,College,Afternoon (12-2 PM),Cycling,22.05,92,2,0.0,0.0,197,1
+Kolkata,46-60,Other,Work,Night (8-11 PM),Cycling,25.19,130,3,0.0,0.0,343,1
+Delhi,36-45,Other,College,Evening (5-8 PM),E-Bike,15.25,65,1,331.31,331.31,64,1
+Mumbai,18-25,Male,Healthcare,Night (8-11 PM),Walking,3.07,10,4,0.0,0.0,26,1
+Kolkata,18-25,Other,Healthcare,Evening (5-8 PM),Metro,21.65,54,2,509.52,254.76,210,1
+Hyderabad,26-35,Female,Work,Afternoon (12-2 PM),Auto Rickshaw,11.08,32,2,951.03,475.51,29,0
+Hyderabad,26-35,Other,Work,Morning (7-9 AM),Bike/Scooter,10.19,48,2,862.58,431.29,151,0
+Pune,36-45,Other,College,Night (8-11 PM),Electric Car,21.58,60,1,840.6,840.6,241,1
+Hyderabad,36-45,Male,Shopping,Morning (7-9 AM),Bus,34.5,88,3,1768.45,589.48,167,1
+Delhi,26-35,Female,Shopping,Afternoon (12-2 PM),Shared Cab,26.36,126,2,2573.78,1286.89,333,0
+Kolkata,18-25,Female,College,Night (8-11 PM),Bike/Scooter,16.17,65,2,1353.06,676.53,222,0
+Bangalore,26-35,Male,Healthcare,Afternoon (12-2 PM),Bike/Scooter,7.42,37,3,592.47,197.49,17,0
+Delhi,26-35,Other,Work,Morning (7-9 AM),Bike/Scooter,3.45,20,4,261.94,65.48,11,0
+Kolkata,18-25,Female,College,Morning (7-9 AM),Metro,1.7,9,1,45.28,45.28,6,1
+Mumbai,26-35,Female,Leisure,Night (8-11 PM),Car (CNG),19.44,107,1,1860.96,1860.96,60,0
+Bangalore,18-25,Male,Work,Morning (7-9 AM),E-Auto,12.28,33,3,342.94,114.31,125,1
+Hyderabad,18-25,Male,Healthcare,Night (8-11 PM),Car (CNG),18.39,55,1,1766.48,1766.48,255,0
+Bangalore,18-25,Female,College,Morning (7-9 AM),Bus,23.28,130,4,1100.19,275.05,254,1
+Chennai,36-45,Male,Work,Afternoon (12-2 PM),Car (CNG),33.52,93,1,2885.16,2885.16,212,0
+Bangalore,36-45,Other,Shopping,Evening (5-8 PM),Metro,19.04,93,2,485.48,242.74,259,1
+Delhi,26-35,Other,College,Evening (5-8 PM),E-Auto,32.15,185,1,995.7,995.7,394,1
+Bangalore,46-60,Other,Shopping,Afternoon (12-2 PM),Metro,16.19,96,1,428.78,428.78,56,1
+Delhi,46-60,Other,Healthcare,Evening (5-8 PM),Bus,34.82,134,3,1630.23,543.41,293,1
+Bangalore,46-60,Other,Leisure,Afternoon (12-2 PM),Electric Car,32.33,143,1,1262.99,1262.99,291,1
+Kolkata,26-35,Other,Work,Afternoon (12-2 PM),Car (CNG),20.75,94,1,1838.31,1838.31,229,0
+Pune,26-35,Male,Work,Evening (5-8 PM),Car (Petrol),7.91,30,1,1438.99,1438.99,65,0
+Pune,26-35,Male,College,Morning (7-9 AM),Bike/Scooter,11.02,60,4,818.85,204.71,57,0
+Bangalore,18-25,Female,Leisure,Afternoon (12-2 PM),Metro,25.92,103,1,673.42,673.42,288,1
+Mumbai,26-35,Female,College,Evening (5-8 PM),Bike/Scooter,13.42,37,4,983.2,245.8,53,0
+Ahmedabad,26-35,Male,Work,Afternoon (12-2 PM),Metro,25.57,122,1,632.09,632.09,146,1
+Bangalore,36-45,Other,Leisure,Evening (5-8 PM),Car (Petrol),14.48,84,1,2424.0,2424.0,114,0
+Chennai,26-35,Other,College,Night (8-11 PM),Metro,32.67,92,4,779.48,194.87,481,1
+Mumbai,46-60,Female,Shopping,Night (8-11 PM),Auto Rickshaw,14.34,85,1,1373.84,1373.84,181,0
+Kolkata,18-25,Female,Leisure,Evening (5-8 PM),Bike/Scooter,2.86,11,3,222.92,74.31,10,0
+Mumbai,36-45,Male,Leisure,Afternoon (12-2 PM),Auto Rickshaw,10.6,29,1,961.93,961.93,125,0
+Mumbai,36-45,Male,Shopping,Morning (7-9 AM),Auto Rickshaw,10.15,45,4,1000.59,250.15,26,0
+Pune,26-35,Other,Work,Evening (5-8 PM),E-Auto,33.6,121,4,1008.04,252.01,384,1
+Kolkata,46-60,Female,Leisure,Morning (7-9 AM),Shared Cab,18.12,94,1,1812.79,1812.79,175,0
+Hyderabad,26-35,Male,College,Afternoon (12-2 PM),Bike/Scooter,6.15,34,1,488.37,488.37,88,0
+Pune,46-60,Male,College,Morning (7-9 AM),E-Bike,27.7,104,4,536.16,134.04,70,1
+Bangalore,36-45,Other,Work,Night (8-11 PM),Walking,22.34,119,2,0.0,0.0,267,1
+Delhi,36-45,Male,Work,Afternoon (12-2 PM),E-Bike,11.67,36,3,253.66,84.55,111,1
+Ahmedabad,26-35,Male,Leisure,Night (8-11 PM),E-Auto,34.53,179,4,1135.03,283.76,361,1
+Mumbai,36-45,Female,Work,Night (8-11 PM),Bus,30.21,166,2,1480.57,740.28,234,1
+Ahmedabad,26-35,Other,Leisure,Morning (7-9 AM),E-Auto,30.83,82,1,1015.77,1015.77,359,1
+Bangalore,46-60,Female,Work,Evening (5-8 PM),Car (CNG),10.88,42,1,912.26,912.26,32,0
+Ahmedabad,18-25,Female,Healthcare,Afternoon (12-2 PM),E-Bike,22.84,94,1,493.36,493.36,99,1
+Kolkata,46-60,Male,Shopping,Night (8-11 PM),Bus,3.19,15,2,154.47,77.23,36,1
+Mumbai,46-60,Male,Shopping,Night (8-11 PM),Cycling,6.3,30,3,0.0,0.0,59,1
+Ahmedabad,26-35,Male,College,Morning (7-9 AM),Auto Rickshaw,2.84,17,4,274.41,68.6,16,0
+Hyderabad,36-45,Male,Work,Morning (7-9 AM),Metro,3.78,15,4,101.56,25.39,33,1
+Kolkata,26-35,Other,Healthcare,Evening (5-8 PM),Bus,33.75,108,4,1618.96,404.74,279,1
+Kolkata,26-35,Female,Shopping,Morning (7-9 AM),Car (Petrol),20.07,64,1,3680.61,3680.61,229,0
+Bangalore,18-25,Female,College,Night (8-11 PM),E-Bike,32.75,118,4,654.93,163.73,177,1
+Delhi,26-35,Other,Healthcare,Afternoon (12-2 PM),Car (Petrol),8.43,33,1,1570.4,1570.4,77,0
+Pune,36-45,Male,Shopping,Evening (5-8 PM),Auto Rickshaw,33.38,151,1,3287.64,3287.64,227,0
+Delhi,46-60,Other,Shopping,Morning (7-9 AM),Shared Cab,17.97,71,3,1976.36,658.79,118,0
+Bangalore,46-60,Other,Shopping,Morning (7-9 AM),E-Bike,15.57,71,4,291.28,72.82,108,1
+Delhi,18-25,Other,Healthcare,Morning (7-9 AM),Car (CNG),4.05,23,1,329.25,329.25,14,0
+Hyderabad,46-60,Male,Shopping,Night (8-11 PM),Metro,8.2,36,1,216.35,216.35,37,1
+Kolkata,26-35,Other,Shopping,Evening (5-8 PM),Electric Car,24.93,63,1,1045.3,1045.3,171,1
+Hyderabad,46-60,Male,Work,Morning (7-9 AM),E-Auto,29.51,117,2,937.56,468.78,61,1
+Bangalore,46-60,Male,Leisure,Night (8-11 PM),Bus,29.59,151,3,1485.11,495.04,188,1
+Chennai,46-60,Other,College,Night (8-11 PM),Walking,22.91,122,4,0.0,0.0,84,1
+Pune,46-60,Other,Shopping,Afternoon (12-2 PM),Cycling,6.39,32,2,0.0,0.0,55,1
+Pune,18-25,Other,Healthcare,Morning (7-9 AM),Auto Rickshaw,4.17,11,2,339.69,169.84,10,0
+Bangalore,26-35,Other,Healthcare,Evening (5-8 PM),E-Bike,22.57,71,2,476.46,238.23,132,1
+Mumbai,18-25,Male,College,Evening (5-8 PM),E-Auto,3.82,10,1,106.44,106.44,13,1
+Hyderabad,46-60,Male,Healthcare,Morning (7-9 AM),Bike/Scooter,4.15,16,2,331.62,165.81,29,0
+Ahmedabad,46-60,Male,College,Evening (5-8 PM),Electric Car,3.59,14,1,148.98,148.98,22,1
+Mumbai,36-45,Female,Leisure,Morning (7-9 AM),Bike/Scooter,23.43,129,1,1923.59,1923.59,344,0
+Bangalore,26-35,Male,Shopping,Morning (7-9 AM),Cycling,26.22,83,1,0.0,0.0,235,1
+Chennai,36-45,Female,Healthcare,Afternoon (12-2 PM),Car (Petrol),12.14,61,1,1948.13,1948.13,173,0
+Delhi,46-60,Male,Shopping,Afternoon (12-2 PM),Bus,25.07,104,4,1291.59,322.9,192,1
+Chennai,36-45,Male,College,Night (8-11 PM),Electric Car,29.77,175,1,1242.58,1242.58,99,1
+Kolkata,46-60,Male,Leisure,Evening (5-8 PM),E-Bike,15.41,83,1,323.43,323.43,152,1
+Pune,36-45,Other,Healthcare,Evening (5-8 PM),Electric Car,28.86,162,1,1142.72,1142.72,417,1
+Pune,18-25,Male,Shopping,Evening (5-8 PM),Metro,2.02,7,2,47.27,23.64,13,1
+Bangalore,36-45,Male,Leisure,Morning (7-9 AM),Bus,5.16,13,3,248.64,82.88,25,1
+Kolkata,18-25,Other,Healthcare,Night (8-11 PM),E-Auto,21.46,61,3,647.31,215.77,243,1
+Pune,46-60,Male,Work,Night (8-11 PM),Bus,7.74,33,1,352.14,352.14,115,1
+Bangalore,18-25,Female,Shopping,Afternoon (12-2 PM),Walking,12.11,55,3,0.0,0.0,27,1
+Kolkata,18-25,Female,Work,Night (8-11 PM),Car (Petrol),31.46,83,1,5795.35,5795.35,327,0
+Hyderabad,18-25,Female,Shopping,Night (8-11 PM),E-Auto,11.78,33,3,342.5,114.17,99,1
+Ahmedabad,18-25,Male,Work,Morning (7-9 AM),Electric Car,33.88,129,1,1252.59,1252.59,340,1
+Bangalore,18-25,Male,Shopping,Morning (7-9 AM),Car (CNG),34.78,175,1,3356.44,3356.44,172,0
+Mumbai,36-45,Other,Leisure,Night (8-11 PM),E-Auto,31.03,83,3,845.83,281.94,92,1
+Hyderabad,26-35,Other,Healthcare,Night (8-11 PM),Shared Cab,6.79,28,2,629.81,314.9,42,0
+Delhi,46-60,Male,Work,Evening (5-8 PM),Cycling,18.94,91,3,0.0,0.0,117,1
+Hyderabad,18-25,Female,Work,Afternoon (12-2 PM),Shared Cab,3.82,21,2,386.47,193.24,42,0
+Mumbai,26-35,Other,Leisure,Evening (5-8 PM),Electric Car,8.35,26,1,355.28,355.28,28,1
+Hyderabad,36-45,Female,Healthcare,Afternoon (12-2 PM),Shared Cab,16.44,70,2,1530.23,765.12,80,0
+Kolkata,18-25,Other,Work,Afternoon (12-2 PM),Auto Rickshaw,3.33,16,1,295.09,295.09,13,0
+Mumbai,18-25,Other,Work,Evening (5-8 PM),E-Bike,7.36,35,4,133.32,33.33,48,1
+Kolkata,36-45,Male,Work,Night (8-11 PM),Auto Rickshaw,6.12,26,1,551.04,551.04,47,0
+Kolkata,18-25,Other,Work,Afternoon (12-2 PM),Auto Rickshaw,11.0,50,4,970.73,242.68,96,0
+Delhi,18-25,Female,College,Night (8-11 PM),Auto Rickshaw,4.92,22,2,477.79,238.9,14,0
+Kolkata,26-35,Male,Shopping,Evening (5-8 PM),Metro,4.44,25,3,116.19,38.73,37,1
+Hyderabad,26-35,Male,Shopping,Morning (7-9 AM),Shared Cab,1.11,6,4,104.01,26.0,13,0
+Bangalore,18-25,Male,Shopping,Morning (7-9 AM),Bike/Scooter,12.29,72,4,974.39,243.6,93,0
+Bangalore,18-25,Female,College,Night (8-11 PM),Electric Car,26.85,100,1,968.69,968.69,219,1
+Delhi,26-35,Male,Work,Morning (7-9 AM),Car (Petrol),28.84,172,1,4968.76,4968.76,371,0
+Hyderabad,36-45,Female,Healthcare,Morning (7-9 AM),Shared Cab,12.41,46,3,1238.68,412.89,132,0
+Pune,18-25,Male,Healthcare,Afternoon (12-2 PM),E-Auto,25.15,131,4,813.56,203.39,87,1
+Bangalore,18-25,Male,Healthcare,Morning (7-9 AM),Bus,17.93,91,4,850.67,212.67,120,1
+Hyderabad,26-35,Female,Shopping,Evening (5-8 PM),Electric Car,24.08,98,1,1040.11,1040.11,348,1
+Kolkata,36-45,Other,Work,Night (8-11 PM),Walking,15.19,54,1,0.0,0.0,145,1
+Ahmedabad,26-35,Female,College,Evening (5-8 PM),Walking,33.92,119,1,0.0,0.0,288,1
+Bangalore,36-45,Other,Work,Morning (7-9 AM),E-Auto,17.55,62,4,480.65,120.16,44,1
+Ahmedabad,36-45,Female,Leisure,Afternoon (12-2 PM),E-Auto,1.17,6,1,34.06,34.06,6,1
+Delhi,18-25,Female,Shopping,Afternoon (12-2 PM),Shared Cab,10.2,33,1,1121.17,1121.17,59,0
+Kolkata,26-35,Other,Healthcare,Evening (5-8 PM),Metro,14.57,82,3,393.69,131.23,142,1
+Bangalore,36-45,Male,Shopping,Night (8-11 PM),Electric Car,27.1,107,1,1029.8,1029.8,124,1
+Bangalore,36-45,Female,Shopping,Night (8-11 PM),Metro,27.6,78,4,736.07,184.02,304,1
+Ahmedabad,46-60,Male,College,Evening (5-8 PM),Metro,33.69,192,1,835.73,835.73,487,1
+Chennai,46-60,Male,Healthcare,Morning (7-9 AM),Walking,18.42,81,3,0.0,0.0,50,1
+Ahmedabad,18-25,Female,Leisure,Night (8-11 PM),Cycling,16.65,45,1,0.0,0.0,105,1
+Pune,26-35,Other,College,Night (8-11 PM),Car (Petrol),5.13,22,1,886.86,886.86,58,0
+Bangalore,18-25,Female,Leisure,Afternoon (12-2 PM),Auto Rickshaw,31.43,96,3,2907.72,969.24,357,0
+Delhi,26-35,Male,Healthcare,Morning (7-9 AM),Car (CNG),1.0,3,1,91.87,91.87,3,0
+Ahmedabad,36-45,Other,Healthcare,Morning (7-9 AM),Metro,2.89,11,2,66.79,33.4,37,1
